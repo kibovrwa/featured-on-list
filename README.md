@@ -1,6 +1,6 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-11-25 · 943 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-02 · 926 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
@@ -18,7 +18,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - dev.to article: [https://dev.to/dylan_yu_7ffff00b5355942d/content-ops-for-a-small-game-wiki-codes-beginner-walkthrough-as-three-products-40ij](https://dev.to/dylan_yu_7ffff00b5355942d/content-ops-for-a-small-game-wiki-codes-beginner-walkthrough-as-three-products-40ij)
 - Directory Index: [https://directory-index.com/entertainment/100-days-at-sea-wiki-1/](https://directory-index.com/entertainment/100-days-at-sea-wiki-1/)
 - Directree: [https://www.directree.io/tool/100-days-at-sea-wiki](https://www.directree.io/tool/100-days-at-sea-wiki)
-- free-weblink.com: [https://free-weblink.com/100-Days-at-Sea-Codes_299009.html](https://free-weblink.com/100-Days-at-Sea-Codes_299009.html)
 - GitHub: [https://github.com/kibovrwa/100-days-at-sea-codes-guide](https://github.com/kibovrwa/100-days-at-sea-codes-guide)
 - jayde.com: [https://www.jayde.com/profiles/01895856](https://www.jayde.com/profiles/01895856)
 - jet-links.com: [https://jet-links.com/100-Days-at-Sea-Codes_418588.html](https://jet-links.com/100-Days-at-Sea-Codes_418588.html)
@@ -42,7 +41,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - rentry.co: [https://rentry.co/100daysatsea-codes](https://rentry.co/100daysatsea-codes)
 - SaaSHub: [https://www.saashub.com/100-days-at-sea-wiki](https://www.saashub.com/100-days-at-sea-wiki)
 - seobackdirectory.com: [https://www.seobackdirectory.com/detail/-days-at-sea-wiki112181](https://www.seobackdirectory.com/detail/-days-at-sea-wiki112181)
-- sitelike.org: [https://www.sitelike.org/similar/100daysatsea.com/](https://www.sitelike.org/similar/100daysatsea.com/)
 - Slides.com: [https://slides.com/daysatseawiki/how-to-redeem-100-days-at-sea-codes](https://slides.com/daysatseawiki/how-to-redeem-100-days-at-sea-codes)
 - smartseobacklink.com: [https://www.smartseobacklink.com/detail/-days-at-sea-wiki82736](https://www.smartseobacklink.com/detail/-days-at-sea-wiki82736)
 - Telegraph: [https://telegra.ph/100-Days-at-Sea-a-first-week-checklist-for-new-players-10-16](https://telegra.ph/100-Days-at-Sea-a-first-week-checklist-for-new-players-10-16)
@@ -169,7 +167,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - simdif.com: [https://astral-moon-notes.simdif.com/](https://astral-moon-notes.simdif.com/)
 - simdif.com: [https://astral-transit-notes.simdif.com/](https://astral-transit-notes.simdif.com/)
 - SITE123: [https://6ade7f56aa278.site123.me/](https://6ade7f56aa278.site123.me/)
-- sitelike.org: [https://www.sitelike.org/similar/astralhoro.com/](https://www.sitelike.org/similar/astralhoro.com/)
 - Slides.com: [https://slides.com/astralhoroapp/how-to-read-your-natal-chart](https://slides.com/astralhoroapp/how-to-read-your-natal-chart)
 - SmartBizTools: [https://smartbiztools.io/ai-tools/astralhoro-rising-sign-calculator/](https://smartbiztools.io/ai-tools/astralhoro-rising-sign-calculator/)
 - solo.to: [https://solo.to/astralhoro](https://solo.to/astralhoro)
@@ -188,7 +185,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Telegraph: [https://telegra.ph/How-to-Read-Your-Natal-Chart-A-Step-by-Step-Guide-for-Beginners-10-16](https://telegra.ph/How-to-Read-Your-Natal-Chart-A-Step-by-Step-Guide-for-Beginners-10-16)
 - Telegraph: [https://telegra.ph/Birth-Time-Accuracy-Matters-More-Than-Sun-Sign-Labels-10-28](https://telegra.ph/Birth-Time-Accuracy-Matters-More-Than-Sun-Sign-Labels-10-28)
 - text.is: [https://text.is/venus-sign-notes-ah](https://text.is/venus-sign-notes-ah)
-- thedailyworkflow.com: [https://thedailyworkflow.com/service/AstralHoro](https://thedailyworkflow.com/service/AstralHoro)
 - theresanaiforthat.com: [https://theresanaiforthat.com/@horo-horo/](https://theresanaiforthat.com/@horo-horo/)
 - tiiny.site: [https://astralhoro-moon.tiiny.site](https://astralhoro-moon.tiiny.site)
 - TinyLaunch: [https://www.tinylaunch.com/launch/25983-astralhoro](https://www.tinylaunch.com/launch/25983-astralhoro)
@@ -236,6 +232,7 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - AI BirdView: [https://aibirdview.com/tools/chatgpt2word](https://aibirdview.com/tools/chatgpt2word)
 - AI Social Tools: [https://aisocialtools.co/ai-directory/chatgpt2word-chatgpt-to-word-converter](https://aisocialtools.co/ai-directory/chatgpt2word-chatgpt-to-word-converter)
 - AICatalog: [https://aicatalog.com.ua/tool/chatgpt2word](https://aicatalog.com.ua/tool/chatgpt2word)
+- aitoolex: [https://aitoolex.com/item/chatgpt2word](https://aitoolex.com/item/chatgpt2word)
 - BloggersMinds: [https://bloggersminds.com/apps/ChatGPT2Word](https://bloggersminds.com/apps/ChatGPT2Word)
 - BuildVoyage: [https://buildvoyage.com/products/chatgpt2word](https://buildvoyage.com/products/chatgpt2word)
 - dev.to article: [https://dev.to/dylan_yu_7ffff00b5355942d/export-a-chatgpt-thread-to-word-without-broken-formatting-pf2](https://dev.to/dylan_yu_7ffff00b5355942d/export-a-chatgpt-thread-to-word-without-broken-formatting-pf2)
@@ -268,7 +265,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - PlastikMuhur: [https://plastikmuhur.xyz/sites/chatgpt2word.com](https://plastikmuhur.xyz/sites/chatgpt2word.com)
 - ProductWatch: [https://productwatch.io/products/chatgpt2word](https://productwatch.io/products/chatgpt2word)
 - SaaSHub: [https://www.saashub.com/chatgpt2word](https://www.saashub.com/chatgpt2word)
-- sitelike.org: [https://www.sitelike.org/similar/chatgpt2word.com/](https://www.sitelike.org/similar/chatgpt2word.com/)
 - Slides.com: [https://slides.com/chatgpt2word/how-to-export-a-chatgpt-table-to-word](https://slides.com/chatgpt2word/how-to-export-a-chatgpt-table-to-word)
 - SpeakerDeck: [https://speakerdeck.com/chatgpt2word/markdown-to-word](https://speakerdeck.com/chatgpt2word/markdown-to-word)
 - TAAFT: [https://theresanaiforthat.com/@chatgpt2word/](https://theresanaiforthat.com/@chatgpt2word/)
@@ -278,7 +274,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - telegra.ph: [https://telegra.ph/Why-a-pasted-ChatGPT-answer-shows--and--in-Word-and-three-ways-to-fix-it-10-02](https://telegra.ph/Why-a-pasted-ChatGPT-answer-shows--and--in-Word-and-three-ways-to-fix-it-10-02)
 - telegra.ph: [https://telegra.ph/ChatGPT-Markdown-into-an-editable-Word-file-10-18](https://telegra.ph/ChatGPT-Markdown-into-an-editable-Word-file-10-18)
 - Telegraph: [https://telegra.ph/Set-the-fonts-of-a-ChatGPT-to-Word-conversion-once-with-a-Pandoc-reference-document-10-02](https://telegra.ph/Set-the-fonts-of-a-ChatGPT-to-Word-conversion-once-with-a-Pandoc-reference-document-10-02)
-- thedailyworkflow.com: [https://thedailyworkflow.com/service/ChatGPT2Word](https://thedailyworkflow.com/service/ChatGPT2Word)
 - TinyLaunch: [https://www.tinylaunch.com/launch/26111-chatgpt2word](https://www.tinylaunch.com/launch/26111-chatgpt2word)
 - TipSeason: [https://www.tipseason.com/aitool/chatgpt2word](https://www.tipseason.com/aitool/chatgpt2word)
 - ToolPotion: [https://toolpotion.ai/en/ai-apps/chatgpt2word](https://toolpotion.ai/en/ai-apps/chatgpt2word)
@@ -311,7 +306,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 
 ## easyfaceai.com
 
-- addurl.online: [https://addurl.online/246866](https://addurl.online/246866)
 - AgentLocker: [https://agentlocker.ai/agent/easyface-ai](https://agentlocker.ai/agent/easyface-ai)
 - AICatalog: [https://aicatalog.com.ua/tool/easyface-ai](https://aicatalog.com.ua/tool/easyface-ai)
 - AIMarketly: [https://www.aimarketly.com/tool/easyface-ai](https://www.aimarketly.com/tool/easyface-ai)
@@ -338,7 +332,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - dpaste.org: [https://dpaste.org/ONEKy](https://dpaste.org/ONEKy)
 - Feeder: [https://feeder.co/discover/464ea11768/easyfaceai-com](https://feeder.co/discover/464ea11768/easyfaceai-com)
 - ffacat.com: [https://ffacat.com/search/easyfaceai/](https://ffacat.com/search/easyfaceai/)
-- free-weblink.com: [https://free-weblink.com/EasyFace-AI-Hair-Color-Try-On_299080.html](https://free-weblink.com/EasyFace-AI-Hair-Color-Try-On_299080.html)
 - GitHub: [https://github.com/kibovrwa/hairstyle-face-shape-guide](https://github.com/kibovrwa/hairstyle-face-shape-guide)
 - GitHub Gist: [https://gist.github.com/kibovrwa/c2beb81762333a1ae1aa7391433fdc71](https://gist.github.com/kibovrwa/c2beb81762333a1ae1aa7391433fdc71)
 - GitLab Snippet: [https://gitlab.com/-/snippets/6070861](https://gitlab.com/-/snippets/6070861)
@@ -373,7 +366,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - SaaSHub: [https://www.saashub.com/easyface-ai](https://www.saashub.com/easyface-ai)
 - showmysites.com: [https://showmysites.com/astralhoro/easyface-ai/](https://showmysites.com/astralhoro/easyface-ai/)
 - simdif.com: [https://easyface-ai-notes.simdif.com/](https://easyface-ai-notes.simdif.com/)
-- SiteLike: [https://www.sitelike.org/similar/easyfaceai.com/](https://www.sitelike.org/similar/easyfaceai.com/)
 - Slides.com: [https://slides.com/easyfaceai/choosing-a-hairstyle-for-your-face-shape-954899](https://slides.com/easyfaceai/choosing-a-hairstyle-for-your-face-shape-954899)
 - SmartBizTools: [https://smartbiztools.io/ai-tools/easyface-ai/](https://smartbiztools.io/ai-tools/easyface-ai/)
 - Straw.page: [https://easyfaceai-tryon.straw.page/](https://easyfaceai-tryon.straw.page/)
@@ -384,7 +376,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Telegraph: [https://telegra.ph/How-to-Choose-a-Hairstyle-for-Your-Face-Shape-A-Practical-5-Step-Guide-10-17](https://telegra.ph/How-to-Choose-a-Hairstyle-for-Your-Face-Shape-A-Practical-5-Step-Guide-10-17)
 - Telegraph: [https://telegra.ph/How-to-Choose-a-Hairstyle-for-Your-Face-Shape-10-20](https://telegra.ph/How-to-Choose-a-Hairstyle-for-Your-Face-Shape-10-20)
 - Telegraph: [https://telegra.ph/EasyFace-Face-Shape--Hairstyle-Guide-11-05](https://telegra.ph/EasyFace-Face-Shape--Hairstyle-Guide-11-05)
-- thedailyworkflow.com: [https://thedailyworkflow.com/service/EasyFace%20AI](https://thedailyworkflow.com/service/EasyFace%20AI)
 - Tiiny Host: [https://easyface-tryon.tiiny.site](https://easyface-tryon.tiiny.site)
 - try.tools: [https://try.tools/tools/easyface-ai-022967](https://try.tools/tools/easyface-ai-022967)
 - Tumblr: [https://www.tumblr.com/easyfaceai/831218827365957632/preview-bangs-and-a-face-shape-haircut-before-you](https://www.tumblr.com/easyfaceai/831218827365957632/preview-bangs-and-a-face-shape-haircut-before-you)
@@ -457,7 +448,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - substack.com: [https://gaivsiq.substack.com/p/gai-vs-full-scale-iq-what-the-gap](https://gaivsiq.substack.com/p/gai-vs-full-scale-iq-what-the-gap)
 - TAAFT: [https://theresanaiforthat.com/@gaivsiq/](https://theresanaiforthat.com/@gaivsiq/)
 - Telegraph: [https://telegra.ph/How-to-read-a-GAI-vs-FSIQ-gap-on-a-Wechsler-report-09-07](https://telegra.ph/How-to-read-a-GAI-vs-FSIQ-gap-on-a-Wechsler-report-09-07)
-- thedailyworkflow.com: [https://thedailyworkflow.com/service/GAIvsIQ](https://thedailyworkflow.com/service/GAIvsIQ)
 - umso.co: [https://wisc-score-notes.umso.co/blog/when-a-wisc-v-report-shows-two-different-ability-numbers](https://wisc-score-notes.umso.co/blog/when-a-wisc-v-report-shows-two-different-ability-numbers)
 - Viesearch: [https://viesearch.com/288hd/gai-vs-iq-calculator](https://viesearch.com/288hd/gai-vs-iq-calculator)
 - webapps.directory: [https://webapps.directory/directory/gaivsiq](https://webapps.directory/directory/gaivsiq)
@@ -494,7 +484,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - ProductWatch: [https://productwatch.io/products/grok-bot](https://productwatch.io/products/grok-bot)
 - rehost.page: [https://lazily-bentley-148.rehost.page/](https://lazily-bentley-148.rehost.page/)
 - sharemyclaudemd.com: [https://sharemyclaudemd.com/p/8M-9eqdKCV](https://sharemyclaudemd.com/p/8M-9eqdKCV)
-- SiteLike: [https://www.sitelike.org/similar/grokbot.run/](https://www.sitelike.org/similar/grokbot.run/)
 - SmartBizTools: [https://smartbiztools.io/ai-tools/grok-bot-download-guide/](https://smartbiztools.io/ai-tools/grok-bot-download-guide/)
 - straw.page: [https://grokbot-guide.straw.page/](https://grokbot-guide.straw.page/)
 - TAAFT: [https://theresanaiforthat.com/@grok-bot/](https://theresanaiforthat.com/@grok-bot/)
@@ -507,6 +496,12 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - WebsiteLaunches: [https://websitelaunches.com/site/grokbot.run](https://websitelaunches.com/site/grokbot.run)
 - withaitools.com: [https://www.withaitools.com/tools/grok-bot](https://www.withaitools.com/tools/grok-bot)
 - yeet.page: [https://quick-cat-e496.yeet.page/](https://quick-cat-e496.yeet.page/)
+
+## magivideo
+
+- dev.to: [https://dev.to/dylan_yu_7ffff00b5355942d/running-magi-2-preview-locally-hardware-storage-and-the-two-stage-pipeline-40b7](https://dev.to/dylan_yu_7ffff00b5355942d/running-magi-2-preview-locally-hardware-storage-and-the-two-stage-pipeline-40b7)
+- Hashnode: [https://magivideo.hashnode.dev/magi-2-preview-vs-the-480b-flagship-what-you-can-download-and-what-you-cannot](https://magivideo.hashnode.dev/magi-2-preview-vs-the-480b-flagship-what-you-can-download-and-what-you-cannot)
+- Slides.com: [https://slides.com/magivideo/writing-a-magi-2-text-to-video-prompt](https://slides.com/magivideo/writing-a-magi-2-text-to-video-prompt)
 
 ## mechangelion.com
 
@@ -538,7 +533,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - ProductWatch: [https://productwatch.io/products/mechangelion-1](https://productwatch.io/products/mechangelion-1)
 - pythonanywhere.com: [https://mechangelion.pythonanywhere.com/](https://mechangelion.pythonanywhere.com/)
 - sharemyclaudemd.com: [https://sharemyclaudemd.com/p/G7LkN9oURH](https://sharemyclaudemd.com/p/G7LkN9oURH)
-- SiteLike: [https://www.sitelike.org/similar/mechangelion.com/](https://www.sitelike.org/similar/mechangelion.com/)
 - Slides.com: [https://slides.com/mechangelion/play-mechangelion-in-the-browser](https://slides.com/mechangelion/play-mechangelion-in-the-browser)
 - straw.page: [https://mechangelion.straw.page/](https://mechangelion.straw.page/)
 - Telegraph: [https://telegra.ph/Play-Mechangelion-in-the-browser-10-17](https://telegra.ph/Play-Mechangelion-in-the-browser-10-17)
@@ -571,7 +565,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - productwatch.io: [https://productwatch.io/products/minecraft-schematic-generator](https://productwatch.io/products/minecraft-schematic-generator)
 - SaaSHub: [https://www.saashub.com/minecraft-schematic-generator](https://www.saashub.com/minecraft-schematic-generator)
 - Scrapbox: [https://scrapbox.io/mcschematicgen/Minecraft_Schematic_Generator:_how_to_use_(summary)](https://scrapbox.io/mcschematicgen/Minecraft_Schematic_Generator:_how_to_use_(summary))
-- sitelike.org: [https://www.sitelike.org/similar/minecraftschematicgenerator.com/](https://www.sitelike.org/similar/minecraftschematicgenerator.com/)
 - TAAFT: [https://theresanaiforthat.com/@minecraft-schematic/](https://theresanaiforthat.com/@minecraft-schematic/)
 - telegra.ph: [https://telegra.ph/Schematic-generator-problems-quota-locks-empty-Load-Schematics-short-prompts-10-14](https://telegra.ph/Schematic-generator-problems-quota-locks-empty-Load-Schematics-short-prompts-10-14)
 - Telegraph: [https://telegra.ph/Alt-plus-scroll-moved-the-blue-box-not-the-house-10-12](https://telegra.ph/Alt-plus-scroll-moved-the-blue-box-not-the-house-10-12)
@@ -690,7 +683,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Rentry: [https://rentry.co/webrn9yp](https://rentry.co/webrn9yp)
 - seolisting.io: [https://seolisting.io/listings/reelsongfinder](https://seolisting.io/listings/reelsongfinder)
 - showmysites.com: [https://www.showmysites.com/astralhoro/reelsongfinder/](https://www.showmysites.com/astralhoro/reelsongfinder/)
-- sitelike.org: [https://www.sitelike.org/similar/reelsongfinder.com/](https://www.sitelike.org/similar/reelsongfinder.com/)
 - Startups Lab: [https://startupslab.site/product/reel-song-finder](https://startupslab.site/product/reel-song-finder)
 - TAAFT: [https://theresanaiforthat.com/@reelsongfinder/](https://theresanaiforthat.com/@reelsongfinder/)
 - Telegraph: [https://telegra.ph/Finding-a-Reels-song-from-a-laptop-with-no-phone-and-no-app-10-02](https://telegra.ph/Finding-a-Reels-song-from-a-laptop-with-no-phone-and-no-app-10-02)
@@ -802,7 +794,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - rentry.co: [https://rentry.co/removeaimeta-remove-exif](https://rentry.co/removeaimeta-remove-exif)
 - Scrapbox: [https://scrapbox.io/removeaimeta/Remove_AI_Meta:_how_to_use_(summary)](https://scrapbox.io/removeaimeta/Remove_AI_Meta:_how_to_use_(summary))
 - sharemyclaudemd.com: [https://sharemyclaudemd.com/p/AbJp_KDMAZ](https://sharemyclaudemd.com/p/AbJp_KDMAZ)
-- sitelike.org: [https://www.sitelike.org/similar/removeaimeta.com/](https://www.sitelike.org/similar/removeaimeta.com/)
 - Slides.com: [https://slides.com/removeaimeta/browser-metadata-cleaner-checklist-inspect-scrub-verify](https://slides.com/removeaimeta/browser-metadata-cleaner-checklist-inspect-scrub-verify)
 - Slides.com: [https://slides.com/removeaimeta/linkedin-cr-panel-the-five-fields-and-the-next-upload](https://slides.com/removeaimeta/linkedin-cr-panel-the-five-fields-and-the-next-upload)
 - Slides.com: [https://slides.com/ramshutter/camera-shutter-count](https://slides.com/ramshutter/camera-shutter-count)
@@ -835,7 +826,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Telegraph article: [https://telegra.ph/An-Etsy-sellers-Friday-clearing-AI-tags-and-GPS-before-listing-photos-10-06](https://telegra.ph/An-Etsy-sellers-Friday-clearing-AI-tags-and-GPS-before-listing-photos-10-06)
 - Telegraph article: [https://telegra.ph/Troubleshooting-Remove-AI-Meta-real-error-messages-and-what-to-do-10-06](https://telegra.ph/Troubleshooting-Remove-AI-Meta-real-error-messages-and-what-to-do-10-06)
 - text.is: [https://text.is/J3PZ5](https://text.is/J3PZ5)
-- thedailyworkflow.com: [https://thedailyworkflow.com/service/Remove%20AI%20Meta](https://thedailyworkflow.com/service/Remove%20AI%20Meta)
 - theresanaiforthat.com: [https://theresanaiforthat.com/@dylan-yu/](https://theresanaiforthat.com/@dylan-yu/)
 - TinyLaunch: [https://www.tinylaunch.com/launch/22710-remove-ai-meta](https://www.tinylaunch.com/launch/22710-remove-ai-meta)
 - tinystartups.com: [https://www.tinystartups.com/startup/remove-ai-meta](https://www.tinystartups.com/startup/remove-ai-meta)
@@ -880,7 +870,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - PlastikMuhur: [https://plastikmuhur.xyz/sites/shortsrank.com](https://plastikmuhur.xyz/sites/shortsrank.com)
 - rentry.co: [https://rentry.co/shortsrank-ranking-video-maker](https://rentry.co/shortsrank-ranking-video-maker)
 - SaaSHub: [https://www.saashub.com/shortsrank](https://www.saashub.com/shortsrank)
-- sitelike.org: [https://www.sitelike.org/similar/shortsrank.com/](https://www.sitelike.org/similar/shortsrank.com/)
 - Slides.com: [https://slides.com/shortsrank/what-a-ranking-video-maker-actually-does](https://slides.com/shortsrank/what-a-ranking-video-maker-actually-does)
 - telegra.ph: [https://telegra.ph/Normalise-clips-before-you-stitch-a-countdown-one-ffmpeg-command-for-size-frame-rate-and-aspect-10-02](https://telegra.ph/Normalise-clips-before-you-stitch-a-countdown-one-ffmpeg-command-for-size-frame-rate-and-aspect-10-02)
 - telegra.ph: [https://telegra.ph/Stitch-ranked-clips-into-a-vertical-countdown-with-ffmpeg-10-02](https://telegra.ph/Stitch-ranked-clips-into-a-vertical-countdown-with-ffmpeg-10-02)
@@ -916,7 +905,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - practicalwebtoolsnotes.blogspot.com (Blogger): [https://practicalwebtoolsnotes.blogspot.com/2026/11/how-to-download-your-snapchat-memories.html](https://practicalwebtoolsnotes.blogspot.com/2026/11/how-to-download-your-snapchat-memories.html)
 - ProductWatch: [https://productwatch.io/products/snapchat-memories-download](https://productwatch.io/products/snapchat-memories-download)
 - SaaSHub: [https://www.saashub.com/snapchat-memories-download](https://www.saashub.com/snapchat-memories-download)
-- SiteLike: [https://www.sitelike.org/similar/snapchatmemoriesdownload.com/](https://www.sitelike.org/similar/snapchatmemoriesdownload.com/)
 - snapchatmemories.hashnode.dev: [https://snapchatmemories.hashnode.dev/snapchat-export-every-photo-comes-as-main-jpg-plus-overlay-png-how-to-put-captions-back](https://snapchatmemories.hashnode.dev/snapchat-export-every-photo-comes-as-main-jpg-plus-overlay-png-how-to-put-captions-back)
 - TAAFT: [https://theresanaiforthat.com/@snapchat-memories-7wxl4/](https://theresanaiforthat.com/@snapchat-memories-7wxl4/)
 - telegra.ph: [https://telegra.ph/How-to-check-your-Snapchat-Memories-storage-and-what-the-5GB-limit-means-in-January-2027-10-02](https://telegra.ph/How-to-check-your-Snapchat-Memories-storage-and-what-the-5GB-limit-means-in-January-2027-10-02)
@@ -959,7 +947,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - NewName.ai: [https://newname.ai/products/srt2word](https://newname.ai/products/srt2word)
 - PeerPush: [https://peerpush.com/p/srt2word](https://peerpush.com/p/srt2word)
 - ProductWatch: [https://productwatch.io/products/srt2word](https://productwatch.io/products/srt2word)
-- SiteLike: [https://www.sitelike.org/similar/srt2word.com/](https://www.sitelike.org/similar/srt2word.com/)
 - TAAFT: [https://theresanaiforthat.com/@srt2word/](https://theresanaiforthat.com/@srt2word/)
 - telegra.ph: [https://telegra.ph/SRT-VTT-or-ASS-which-caption-file-to-download-before-you-make-a-Word-transcript-10-02](https://telegra.ph/SRT-VTT-or-ASS-which-caption-file-to-download-before-you-make-a-Word-transcript-10-02)
 - telegra.ph: [https://telegra.ph/SRT-to-Word-with-timestamps-without-and-why-you-should-not-delete-the-arrows-10-02](https://telegra.ph/SRT-to-Word-with-timestamps-without-and-why-you-should-not-delete-the-arrows-10-02)
@@ -993,7 +980,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - posteezy.com: [https://posteezy.com/how-i-pick-free-web-tool-without-getting-lost-long-list](https://posteezy.com/how-i-pick-free-web-tool-without-getting-lost-long-list)
 - ProductWatch: [https://productwatch.io/products/web-tools-list](https://productwatch.io/products/web-tools-list)
 - SaaSHub: [https://www.saashub.com/web-tools-list](https://www.saashub.com/web-tools-list)
-- sitelike.org: [https://www.sitelike.org/similar/webtoolslist.com](https://www.sitelike.org/similar/webtoolslist.com)
 - straw.page: [https://webtoolslist.straw.page/](https://webtoolslist.straw.page/)
 - TAAFT: [https://theresanaiforthat.com/@webtoolslist/](https://theresanaiforthat.com/@webtoolslist/)
 - Telegraph: [https://telegra.ph/Browser-tools-grouped-by-the-job-10-17](https://telegra.ph/Browser-tools-grouped-by-the-job-10-17)
