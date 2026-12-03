@@ -1,6 +1,6 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-02 · 926 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-03 · 932 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
@@ -18,6 +18,7 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - dev.to article: [https://dev.to/dylan_yu_7ffff00b5355942d/content-ops-for-a-small-game-wiki-codes-beginner-walkthrough-as-three-products-40ij](https://dev.to/dylan_yu_7ffff00b5355942d/content-ops-for-a-small-game-wiki-codes-beginner-walkthrough-as-three-products-40ij)
 - Directory Index: [https://directory-index.com/entertainment/100-days-at-sea-wiki-1/](https://directory-index.com/entertainment/100-days-at-sea-wiki-1/)
 - Directree: [https://www.directree.io/tool/100-days-at-sea-wiki](https://www.directree.io/tool/100-days-at-sea-wiki)
+- free-weblink.com: [https://free-weblink.com/100-Days-at-Sea-Codes_299009.html](https://free-weblink.com/100-Days-at-Sea-Codes_299009.html)
 - GitHub: [https://github.com/kibovrwa/100-days-at-sea-codes-guide](https://github.com/kibovrwa/100-days-at-sea-codes-guide)
 - jayde.com: [https://www.jayde.com/profiles/01895856](https://www.jayde.com/profiles/01895856)
 - jet-links.com: [https://jet-links.com/100-Days-at-Sea-Codes_418588.html](https://jet-links.com/100-Days-at-Sea-Codes_418588.html)
@@ -116,6 +117,7 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - htmlcast.com: [https://htmlcast.com/p/baf96yk](https://htmlcast.com/p/baf96yk)
 - Hugging Face Spaces: [https://astralhoro-moon-sign-notes.static.hf.space/](https://astralhoro-moon-sign-notes.static.hf.space/)
 - Ignitae: [https://ignitae.com/p/astralhoro-rising-sign-calculator](https://ignitae.com/p/astralhoro-rising-sign-calculator)
+- indexflow.tech: [https://indexflow.tech/directory](https://indexflow.tech/directory)
 - indietools.app: [https://www.indietools.app/products/astralhoro-venus-sign-calculator](https://www.indietools.app/products/astralhoro-venus-sign-calculator)
 - inite.ai: [https://inite.ai/en/atlas/astralhoro.com](https://inite.ai/en/atlas/astralhoro.com)
 - jayde.com: [https://www.jayde.com/profiles/01895989](https://www.jayde.com/profiles/01895989)
@@ -306,6 +308,7 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 
 ## easyfaceai.com
 
+- addurl.online: [https://addurl.online/246866](https://addurl.online/246866)
 - AgentLocker: [https://agentlocker.ai/agent/easyface-ai](https://agentlocker.ai/agent/easyface-ai)
 - AICatalog: [https://aicatalog.com.ua/tool/easyface-ai](https://aicatalog.com.ua/tool/easyface-ai)
 - AIMarketly: [https://www.aimarketly.com/tool/easyface-ai](https://www.aimarketly.com/tool/easyface-ai)
@@ -332,6 +335,7 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - dpaste.org: [https://dpaste.org/ONEKy](https://dpaste.org/ONEKy)
 - Feeder: [https://feeder.co/discover/464ea11768/easyfaceai-com](https://feeder.co/discover/464ea11768/easyfaceai-com)
 - ffacat.com: [https://ffacat.com/search/easyfaceai/](https://ffacat.com/search/easyfaceai/)
+- free-weblink.com: [https://free-weblink.com/EasyFace-AI-Hair-Color-Try-On_299080.html](https://free-weblink.com/EasyFace-AI-Hair-Color-Try-On_299080.html)
 - GitHub: [https://github.com/kibovrwa/hairstyle-face-shape-guide](https://github.com/kibovrwa/hairstyle-face-shape-guide)
 - GitHub Gist: [https://gist.github.com/kibovrwa/c2beb81762333a1ae1aa7391433fdc71](https://gist.github.com/kibovrwa/c2beb81762333a1ae1aa7391433fdc71)
 - GitLab Snippet: [https://gitlab.com/-/snippets/6070861](https://gitlab.com/-/snippets/6070861)
@@ -339,6 +343,7 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Hugging Face Spaces: [https://removeaimeta-easyface-notes.static.hf.space/](https://removeaimeta-easyface-notes.static.hf.space/)
 - Ignitae: [https://ignitae.com/p/easyface-ai](https://ignitae.com/p/easyface-ai)
 - ignitae.com: [https://ignitae.com/p/easyface-ai-f7gx](https://ignitae.com/p/easyface-ai-f7gx)
+- indexflow.tech: [https://indexflow.tech/directory](https://indexflow.tech/directory)
 - Joinly: [https://www.joinly.xyz/startups/easyfaceai-com](https://www.joinly.xyz/startups/easyfaceai-com)
 - justlink.org: [https://www.justlink.org/details.php?id=439830](https://www.justlink.org/details.php?id=439830)
 - JustPaste.it: [https://justpaste.it/izyyz](https://justpaste.it/izyyz)
@@ -751,6 +756,7 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Hugging Face Spaces: [https://removeaimeta-remove-ai-meta.static.hf.space/](https://removeaimeta-remove-ai-meta.static.hf.space/)
 - huggingface.co: [https://huggingface.co/spaces/removeaimeta/remove-ai-meta](https://huggingface.co/spaces/removeaimeta/remove-ai-meta)
 - Ignitae: [https://ignitae.com/p/remove-ai-meta](https://ignitae.com/p/remove-ai-meta)
+- indexflow.tech: [https://indexflow.tech/directory](https://indexflow.tech/directory)
 - jayde.com: [https://www.jayde.com/profiles/01895984](https://www.jayde.com/profiles/01895984)
 - Joinly: [https://www.joinly.xyz/startups/removeaimeta-com](https://www.joinly.xyz/startups/removeaimeta-com)
 - justlink.org: [https://www.justlink.org/details.php?id=439783](https://www.justlink.org/details.php?id=439783)
