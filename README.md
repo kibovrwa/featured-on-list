@@ -1,6 +1,6 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-03 · 932 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-03 · 953 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
@@ -285,6 +285,30 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - waywuygan.xyz: [https://waywuygan.xyz/sites/chatgpt2word.com](https://waywuygan.xyz/sites/chatgpt2word.com)
 - WebsiteLaunches: [https://websitelaunches.com/site/chatgpt2word.com](https://websitelaunches.com/site/chatgpt2word.com)
 - WithAITools: [https://www.withaitools.com/tools/markdown-to-word-converter](https://www.withaitools.com/tools/markdown-to-word-converter)
+
+## club
+
+- AddURL.online: [https://addurl.online/257736](https://addurl.online/257736)
+- alivelinks.org: [https://alivelinks.org/Advent-With-Friends-%E2%80%93-Shared-Online-Advent-Calendar_598417.html](https://alivelinks.org/Advent-With-Friends-%E2%80%93-Shared-Online-Advent-Calendar_598417.html)
+- ameblo: [https://ameblo.jp/adventfriendsclub/entry-12986254961.html](https://ameblo.jp/adventfriendsclub/entry-12986254961.html)
+- Blogger: [https://adventcalendarnotes-club.blogspot.com/2026/12/a-practical-checklist-for-making-your.html](https://adventcalendarnotes-club.blogspot.com/2026/12/a-practical-checklist-for-making-your.html)
+- businessfreedirectory.biz: [https://businessfreedirectory.biz/details.php?id=614644](https://businessfreedirectory.biz/details.php?id=614644)
+- dev.to: [https://dev.to/dylan_yu_7ffff00b5355942d/digital-advent-calendar-ideas-for-a-class-or-team-3oln](https://dev.to/dylan_yu_7ffff00b5355942d/digital-advent-calendar-ideas-for-a-class-or-team-3oln)
+- free-weblink.com: [https://free-weblink.com/Advent-With-Friends-%E2%80%93-Shared-Online-Advent-Calendar_302353.html](https://free-weblink.com/Advent-With-Friends-%E2%80%93-Shared-Online-Advent-Calendar_302353.html)
+- GitHub: [https://github.com/kibovrwa/advent-calendar-for-friends](https://github.com/kibovrwa/advent-calendar-for-friends)
+- Google Sites: [https://sites.google.com/view/adventcalendarwithfriendsguide](https://sites.google.com/view/adventcalendarwithfriendsguide)
+- jayde.com: [https://www.jayde.com/profiles/01902147](https://www.jayde.com/profiles/01902147)
+- justlink.org: [https://justlink.org/details.php?id=442740](https://justlink.org/details.php?id=442740)
+- link-boy.org: [https://link-boy.org/details.php?id=381238](https://link-boy.org/details.php?id=381238)
+- link-man.org: [https://link-man.org/Advent-With-Friends-%E2%80%93-Shared-Online-Advent-Calendar_422284.html](https://link-man.org/Advent-With-Friends-%E2%80%93-Shared-Online-Advent-Calendar_422284.html)
+- magicly.bio: [https://magicly.bio/adventwithfriends](https://magicly.bio/adventwithfriends)
+- Pearltrees: [https://www.pearltrees.com/adventfriendsclub/item844257612](https://www.pearltrees.com/adventfriendsclub/item844257612)
+- PlastikMuhur: [https://plastikmuhur.xyz/sites/adventwithfriends.club](https://plastikmuhur.xyz/sites/adventwithfriends.club)
+- posteezy: [https://posteezy.com/how-make-your-own-advent-calendar-friends-online](https://posteezy.com/how-make-your-own-advent-calendar-friends-online)
+- Slides.com: [https://slides.com/adventfriendsclub/how-a-digital-advent-calendar-works-for-friends](https://slides.com/adventfriendsclub/how-a-digital-advent-calendar-works-for-friends)
+- Telegraph: [https://telegra.ph/Gift-Exchange-Etiquette-for-a-Friends-Advent-Calendar-12-02](https://telegra.ph/Gift-Exchange-Etiquette-for-a-Friends-Advent-Calendar-12-02)
+- trafficdirectory.org: [https://trafficdirectory.org/Advent-With-Friends-%E2%80%93-Shared-Online-Advent-Calendar_291046.html](https://trafficdirectory.org/Advent-With-Friends-%E2%80%93-Shared-Online-Advent-Calendar_291046.html)
+- waywuygan.xyz: [https://waywuygan.xyz/sites/adventwithfriends.club](https://waywuygan.xyz/sites/adventwithfriends.club)
 
 ## dotih
 
