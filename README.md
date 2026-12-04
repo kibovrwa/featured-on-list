@@ -1,6 +1,6 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-03 · 953 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-04 · 933 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
@@ -51,7 +51,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Uneed: [https://www.uneed.best/tool/100-days-at-sea-wiki](https://www.uneed.best/tool/100-days-at-sea-wiki)
 - waywuygan.xyz: [https://waywuygan.xyz/sites/www.100daysatsea.com](https://waywuygan.xyz/sites/www.100daysatsea.com)
 - WikiIndex: [https://wikiindex.org/w/100_Days_at_Sea_Wiki](https://wikiindex.org/w/100_Days_at_Sea_Wiki)
-- WithAITools: [https://www.withaitools.com/tools/100-days-at-sea-codes](https://www.withaitools.com/tools/100-days-at-sea-codes)
 - zearches.com: [https://zearches.com/directory.php?slug=gaming-esports&q=100daysatsea](https://zearches.com/directory.php?slug=gaming-esports&q=100daysatsea)
 
 ## animecardfarm
@@ -117,7 +116,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - htmlcast.com: [https://htmlcast.com/p/baf96yk](https://htmlcast.com/p/baf96yk)
 - Hugging Face Spaces: [https://astralhoro-moon-sign-notes.static.hf.space/](https://astralhoro-moon-sign-notes.static.hf.space/)
 - Ignitae: [https://ignitae.com/p/astralhoro-rising-sign-calculator](https://ignitae.com/p/astralhoro-rising-sign-calculator)
-- indexflow.tech: [https://indexflow.tech/directory](https://indexflow.tech/directory)
 - indietools.app: [https://www.indietools.app/products/astralhoro-venus-sign-calculator](https://www.indietools.app/products/astralhoro-venus-sign-calculator)
 - inite.ai: [https://inite.ai/en/atlas/astralhoro.com](https://inite.ai/en/atlas/astralhoro.com)
 - jayde.com: [https://www.jayde.com/profiles/01895989](https://www.jayde.com/profiles/01895989)
@@ -205,7 +203,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - websitelaunches.com: [https://websitelaunches.com/site/astralhoro.com](https://websitelaunches.com/site/astralhoro.com)
 - wikidot.com: [https://moon-sign-notes.wikidot.com/sign-first-house-second](https://moon-sign-notes.wikidot.com/sign-first-house-second)
 - wikiindex.org: [https://wikiindex.org/w/AstralHoro](https://wikiindex.org/w/AstralHoro)
-- WithAITools: [https://www.withaitools.com/tools/astralhoro-free-birth-chart](https://www.withaitools.com/tools/astralhoro-free-birth-chart)
 - wixsite.com: [https://hello975457.wixsite.com/yes-no-tarot-notes](https://hello975457.wixsite.com/yes-no-tarot-notes)
 - WordPress.com: [https://astralrisingnotes.wordpress.com/2026/10/25/cancer-moon-vs-cancer-rising-why-the-same-sign-feels-so-different/](https://astralrisingnotes.wordpress.com/2026/10/25/cancer-moon-vs-cancer-rising-why-the-same-sign-feels-so-different/)
 - workers.dev: [https://astral-leo-notes.phtechgroup.workers.dev/](https://astral-leo-notes.phtechgroup.workers.dev/)
@@ -234,7 +231,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - AI BirdView: [https://aibirdview.com/tools/chatgpt2word](https://aibirdview.com/tools/chatgpt2word)
 - AI Social Tools: [https://aisocialtools.co/ai-directory/chatgpt2word-chatgpt-to-word-converter](https://aisocialtools.co/ai-directory/chatgpt2word-chatgpt-to-word-converter)
 - AICatalog: [https://aicatalog.com.ua/tool/chatgpt2word](https://aicatalog.com.ua/tool/chatgpt2word)
-- aitoolex: [https://aitoolex.com/item/chatgpt2word](https://aitoolex.com/item/chatgpt2word)
 - BloggersMinds: [https://bloggersminds.com/apps/ChatGPT2Word](https://bloggersminds.com/apps/ChatGPT2Word)
 - BuildVoyage: [https://buildvoyage.com/products/chatgpt2word](https://buildvoyage.com/products/chatgpt2word)
 - dev.to article: [https://dev.to/dylan_yu_7ffff00b5355942d/export-a-chatgpt-thread-to-word-without-broken-formatting-pf2](https://dev.to/dylan_yu_7ffff00b5355942d/export-a-chatgpt-thread-to-word-without-broken-formatting-pf2)
@@ -284,7 +280,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Viesearch: [https://viesearch.com/28kar/chatgpt-to-word](https://viesearch.com/28kar/chatgpt-to-word)
 - waywuygan.xyz: [https://waywuygan.xyz/sites/chatgpt2word.com](https://waywuygan.xyz/sites/chatgpt2word.com)
 - WebsiteLaunches: [https://websitelaunches.com/site/chatgpt2word.com](https://websitelaunches.com/site/chatgpt2word.com)
-- WithAITools: [https://www.withaitools.com/tools/markdown-to-word-converter](https://www.withaitools.com/tools/markdown-to-word-converter)
 
 ## club
 
@@ -327,7 +322,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - text.is: [https://text.is/gazo-format-memo-dotih](https://text.is/gazo-format-memo-dotih)
 - tot.page: [https://tot.page/YIbjj0b7dBRKtJc828s3Ew](https://tot.page/YIbjj0b7dBRKtJc828s3Ew)
 - wantguns.dev: [https://bin.wantguns.dev/N2q7Pp.html](https://bin.wantguns.dev/N2q7Pp.html)
-- withaitools.com: [https://www.withaitools.com/tools/dotih-heic-jpg](https://www.withaitools.com/tools/dotih-heic-jpg)
 - yeet.page: [https://bold-bird-0d04.yeet.page/](https://bold-bird-0d04.yeet.page/)
 
 ## easyfaceai.com
@@ -367,7 +361,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Hugging Face Spaces: [https://removeaimeta-easyface-notes.static.hf.space/](https://removeaimeta-easyface-notes.static.hf.space/)
 - Ignitae: [https://ignitae.com/p/easyface-ai](https://ignitae.com/p/easyface-ai)
 - ignitae.com: [https://ignitae.com/p/easyface-ai-f7gx](https://ignitae.com/p/easyface-ai-f7gx)
-- indexflow.tech: [https://indexflow.tech/directory](https://indexflow.tech/directory)
 - Joinly: [https://www.joinly.xyz/startups/easyfaceai-com](https://www.joinly.xyz/startups/easyfaceai-com)
 - justlink.org: [https://www.justlink.org/details.php?id=439830](https://www.justlink.org/details.php?id=439830)
 - JustPaste.it: [https://justpaste.it/izyyz](https://justpaste.it/izyyz)
@@ -416,7 +409,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - webflow.io: [https://outfit-preview-tips.webflow.io/](https://outfit-preview-tips.webflow.io/)
 - WebsiteLaunches: [https://websitelaunches.com/site/easyfaceai.com](https://websitelaunches.com/site/easyfaceai.com)
 - wikiindex.org: [https://wikiindex.org/w/EasyFace_AI](https://wikiindex.org/w/EasyFace_AI)
-- WithAITools: [https://www.withaitools.com/tools/looks-by-easyface-ai](https://www.withaitools.com/tools/looks-by-easyface-ai)
 - WordPress.com: [https://easyfaceaihairstyles.wordpress.com/2026/10/23/face-shape-and-age-preview-a-hairstyle-before-you-commit/](https://easyfaceaihairstyles.wordpress.com/2026/10/23/face-shape-and-age-preview-a-hairstyle-before-you-commit/)
 - Zenodo: [https://zenodo.org/records/23444747](https://zenodo.org/records/23444747)
 
@@ -483,7 +475,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - webflow.io: [https://gaivsiq-notes.webflow.io](https://gaivsiq-notes.webflow.io)
 - WebsiteLaunches: [https://websitelaunches.com/site/gaivsiq.com](https://websitelaunches.com/site/gaivsiq.com)
 - weebly.com: [https://gaivsiq-notes.weebly.com](https://gaivsiq-notes.weebly.com)
-- WithAITools: [https://www.withaitools.com/tools/gaivsiq](https://www.withaitools.com/tools/gaivsiq)
 - wixsite.com: [https://hello4753391.wixsite.com/gaivsiq-notes](https://hello4753391.wixsite.com/gaivsiq-notes)
 - yeet.page: [https://fast-fish-caba.yeet.page/](https://fast-fish-caba.yeet.page/)
 - Zenodo: [https://doi.org/10.5281/zenodo.22643625](https://doi.org/10.5281/zenodo.22643625)
@@ -523,7 +514,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Uneed: [https://www.uneed.best/tool/grok-bot](https://www.uneed.best/tool/grok-bot)
 - Vercel: [https://gb-what-is-grok-bot.vercel.app/](https://gb-what-is-grok-bot.vercel.app/)
 - WebsiteLaunches: [https://websitelaunches.com/site/grokbot.run](https://websitelaunches.com/site/grokbot.run)
-- withaitools.com: [https://www.withaitools.com/tools/grok-bot](https://www.withaitools.com/tools/grok-bot)
 - yeet.page: [https://quick-cat-e496.yeet.page/](https://quick-cat-e496.yeet.page/)
 
 ## magivideo
@@ -571,7 +561,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - webflow.io: [https://mechangelion-notes.webflow.io/](https://mechangelion-notes.webflow.io/)
 - WebsiteLaunches: [https://websitelaunches.com/site/mechangelion.com](https://websitelaunches.com/site/mechangelion.com)
 - wikiindex.org: [https://wikiindex.org/w/Mechangelion](https://wikiindex.org/w/Mechangelion)
-- withaitools.com: [https://www.withaitools.com/tools/mechangelion](https://www.withaitools.com/tools/mechangelion)
 - yeet.page: [https://smart-cloud-a57c.yeet.page/](https://smart-cloud-a57c.yeet.page/)
 
 ## minecraftschematicgenerator.com
@@ -609,7 +598,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - tinytools: [https://tinytools.tools/t/minecraft-schematic-converter-by-msg-899c14b9](https://tinytools.tools/t/minecraft-schematic-converter-by-msg-899c14b9)
 - Vercel: [https://msg-load-litematic.vercel.app/](https://msg-load-litematic.vercel.app/)
 - websitelaunches.com: [https://websitelaunches.com/site/minecraftschematicgenerator.com](https://websitelaunches.com/site/minecraftschematicgenerator.com)
-- WithAITools: [https://www.withaitools.com/tools/minecraft-schematic-generator](https://www.withaitools.com/tools/minecraft-schematic-generator)
 
 ## monareel
 
@@ -626,7 +614,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - DEV.to: [https://dev.to/dylan_yu_7ffff00b5355942d/price-a-monareel-render-before-you-hit-send-4966](https://dev.to/dylan_yu_7ffff00b5355942d/price-a-monareel-render-before-you-hit-send-4966)
 - develif.com: [https://develif.com/s/monareel](https://develif.com/s/monareel)
 - directory-index.com: [https://directory-index.com/technology/monareel/](https://directory-index.com/technology/monareel/)
-- docs-md.com: [https://docs-md.com/eternal-mesa-qNsiz](https://docs-md.com/eternal-mesa-qNsiz)
 - GitHub Gist: [https://gist.github.com/kibovrwa/9121743dc936019bfc9791e0bbde0b3d](https://gist.github.com/kibovrwa/9121743dc936019bfc9791e0bbde0b3d)
 - github.com: [https://github.com/kibovrwa/awesome-photo-to-video-templates](https://github.com/kibovrwa/awesome-photo-to-video-templates)
 - graph.org: [https://graph.org/MonaReel-photo-to-video-AI-11-02-2](https://graph.org/MonaReel-photo-to-video-AI-11-02-2)
@@ -674,7 +661,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Vercel: [https://monareel-ai-video.vercel.app/](https://monareel-ai-video.vercel.app/)
 - wantguns.dev: [https://bin.wantguns.dev/Pps0oa](https://bin.wantguns.dev/Pps0oa)
 - websitelaunches.com: [https://websitelaunches.com/site/monareel.com](https://websitelaunches.com/site/monareel.com)
-- withaitools.com: [https://www.withaitools.com/tools/monareel](https://www.withaitools.com/tools/monareel)
 - write.as: [https://write.as/mcihqau0wd2jx.md](https://write.as/mcihqau0wd2jx.md)
 - yeet.md: [https://yeet.md/s/RX34Jy-J](https://yeet.md/s/RX34Jy-J)
 - yeet.page: [https://stupid-star-ca23.yeet.page/](https://stupid-star-ca23.yeet.page/)
@@ -723,7 +709,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Vercel: [https://reelsong-what-song-reel.vercel.app/](https://reelsong-what-song-reel.vercel.app/)
 - Viesearch: [https://viesearch.com/28wba/reel-song-finder-find-song-from-instagram-reel](https://viesearch.com/28wba/reel-song-finder-find-song-from-instagram-reel)
 - websitelaunches.com: [https://websitelaunches.com/site/reelsongfinder.com](https://websitelaunches.com/site/reelsongfinder.com)
-- WithAITools: [https://www.withaitools.com/tools/reelsongfinder](https://www.withaitools.com/tools/reelsongfinder)
 
 ## removeaimeta.com
 
@@ -780,7 +765,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Hugging Face Spaces: [https://removeaimeta-remove-ai-meta.static.hf.space/](https://removeaimeta-remove-ai-meta.static.hf.space/)
 - huggingface.co: [https://huggingface.co/spaces/removeaimeta/remove-ai-meta](https://huggingface.co/spaces/removeaimeta/remove-ai-meta)
 - Ignitae: [https://ignitae.com/p/remove-ai-meta](https://ignitae.com/p/remove-ai-meta)
-- indexflow.tech: [https://indexflow.tech/directory](https://indexflow.tech/directory)
 - jayde.com: [https://www.jayde.com/profiles/01895984](https://www.jayde.com/profiles/01895984)
 - Joinly: [https://www.joinly.xyz/startups/removeaimeta-com](https://www.joinly.xyz/startups/removeaimeta-com)
 - justlink.org: [https://www.justlink.org/details.php?id=439783](https://www.justlink.org/details.php?id=439783)
@@ -872,7 +856,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - websitelaunches.com: [https://websitelaunches.com/site/removeaimeta.com](https://websitelaunches.com/site/removeaimeta.com)
 - webtoolslist.com: [https://webtoolslist.com/t/remove-ai-meta](https://webtoolslist.com/t/remove-ai-meta)
 - wikiindex.org: [https://wikiindex.org/w/Remove_AI_Meta](https://wikiindex.org/w/Remove_AI_Meta)
-- WithAITools: [https://www.withaitools.com/tools/remove-instagram-ai-info](https://www.withaitools.com/tools/remove-instagram-ai-info)
 - wordpress.com: [https://removeaimeta.wordpress.com/2026/11/16/what-ai-image-generators-leave-inside-your-files/](https://removeaimeta.wordpress.com/2026/11/16/what-ai-image-generators-leave-inside-your-files/)
 - write.as: [https://write.as/qbo2qddl11b6u](https://write.as/qbo2qddl11b6u)
 - write.as: [https://write.as/qbo2qddl11b6u.md](https://write.as/qbo2qddl11b6u.md)
@@ -908,7 +891,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Telegraph: [https://telegra.ph/Why-clip-length-beats-fancy-transitions-in-Shorts-ranking-videos-10-18](https://telegra.ph/Why-clip-length-beats-fancy-transitions-in-Shorts-ranking-videos-10-18)
 - Uneed: [https://www.uneed.best/tool/shortsrank](https://www.uneed.best/tool/shortsrank)
 - Viesearch: [https://viesearch.com/28suw/shortsrank](https://viesearch.com/28suw/shortsrank)
-- WithAITools: [https://www.withaitools.com/tools/ranking-video-maker](https://www.withaitools.com/tools/ranking-video-maker)
 
 ## snapchatmemoriesdownload.com
 
@@ -1013,7 +995,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - straw.page: [https://webtoolslist.straw.page/](https://webtoolslist.straw.page/)
 - TAAFT: [https://theresanaiforthat.com/@webtoolslist/](https://theresanaiforthat.com/@webtoolslist/)
 - Telegraph: [https://telegra.ph/Browser-tools-grouped-by-the-job-10-17](https://telegra.ph/Browser-tools-grouped-by-the-job-10-17)
-- withaitools.com: [https://www.withaitools.com/tools/web-tools-list](https://www.withaitools.com/tools/web-tools-list)
 
 ## Other projects
 
@@ -1029,7 +1010,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - straw.page: [https://alternativeswiki.straw.page/](https://alternativeswiki.straw.page/)
 - telegra.ph: [https://telegra.ph/Merging-consecutive-subtitle-cues-from-one-speaker-a-small-Python-function-and-the-gap-rule-it-depends-on-10-02](https://telegra.ph/Merging-consecutive-subtitle-cues-from-one-speaker-a-small-Python-function-and-the-gap-rule-it-depends-on-10-02)
 - umso.co: [https://alternativeswiki.umso.co/blog/comparing-software-alternatives](https://alternativeswiki.umso.co/blog/comparing-software-alternatives)
-- withaitools.com: [https://www.withaitools.com/tools/alternativeswiki](https://www.withaitools.com/tools/alternativeswiki)
 - www.tinylaunch.com: [https://www.tinylaunch.com/launch/22710](https://www.tinylaunch.com/launch/22710)
 
 ## Mirrors
