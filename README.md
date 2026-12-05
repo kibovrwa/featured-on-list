@@ -1,6 +1,6 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-05 · 933 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-05 · 943 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
@@ -210,6 +210,16 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - write.as: [https://write.as/bz62xgb3oozlr.md](https://write.as/bz62xgb3oozlr.md)
 - yeet.page: [https://clever-wave-db54.yeet.page/](https://clever-wave-db54.yeet.page/)
 - Zenodo: [https://zenodo.org/records/23511579](https://zenodo.org/records/23511579)
+
+## backlinkrush
+
+- Flickr: [https://www.flickr.com/people/205209298@N04/](https://www.flickr.com/people/205209298@N04/)
+- Hugging Face Spaces: [https://backlinkrush-dr-band-reader.static.hf.space/](https://backlinkrush-dr-band-reader.static.hf.space/)
+- PlastikMuhur: [https://plastikmuhur.xyz/sites/backlinkrush.com](https://plastikmuhur.xyz/sites/backlinkrush.com)
+- Slides.com: [https://slides.com/backlinkrush/how-to-verify-a-dr-claim-before-you-pay-for-links](https://slides.com/backlinkrush/how-to-verify-a-dr-claim-before-you-pay-for-links)
+- dev.to: [https://dev.to/backlinkrush/why-your-new-site-shows-dr-0-and-a-checklist-to-verify-it-3252](https://dev.to/backlinkrush/why-your-new-site-shows-dr-0-and-a-checklist-to-verify-it-3252)
+- huggingface.co: [https://huggingface.co/spaces/backlinkrush/dr-band-reader](https://huggingface.co/spaces/backlinkrush/dr-band-reader)
+- waywuygan.xyz: [https://waywuygan.xyz/sites/backlinkrush.com](https://waywuygan.xyz/sites/backlinkrush.com)
 
 ## bibproof
 
@@ -562,6 +572,12 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - WebsiteLaunches: [https://websitelaunches.com/site/mechangelion.com](https://websitelaunches.com/site/mechangelion.com)
 - wikiindex.org: [https://wikiindex.org/w/Mechangelion](https://wikiindex.org/w/Mechangelion)
 - yeet.page: [https://smart-cloud-a57c.yeet.page/](https://smart-cloud-a57c.yeet.page/)
+
+## minimaxm4
+
+- Hugging Face Spaces: [https://minimaxm4-minimax-m4-guide.static.hf.space/](https://minimaxm4-minimax-m4-guide.static.hf.space/)
+- dev.to: [https://dev.to/minimaxm4guide/how-to-call-the-minimax-m4-api-model-id-pricing-code-65k](https://dev.to/minimaxm4guide/how-to-call-the-minimax-m4-api-model-id-pricing-code-65k)
+- huggingface.co: [https://huggingface.co/spaces/minimaxm4/minimax-m4-guide](https://huggingface.co/spaces/minimaxm4/minimax-m4-guide)
 
 ## minecraftschematicgenerator.com
 
