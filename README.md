@@ -1,6 +1,6 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-05 · 944 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-06 · 946 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
@@ -478,8 +478,10 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - straw.page: [https://gai-and-fsiq.straw.page/](https://gai-and-fsiq.straw.page/)
 - studio.site: [https://wisc-score-notes.studio.site/](https://wisc-score-notes.studio.site/)
 - substack.com: [https://gaivsiq.substack.com/p/gai-vs-full-scale-iq-what-the-gap](https://gaivsiq.substack.com/p/gai-vs-full-scale-iq-what-the-gap)
+- substack.com: [https://gaivsiq.substack.com/p/the-gai-label-stayed-the-subtest](https://gaivsiq.substack.com/p/the-gai-label-stayed-the-subtest)
 - TAAFT: [https://theresanaiforthat.com/@gaivsiq/](https://theresanaiforthat.com/@gaivsiq/)
 - Telegraph: [https://telegra.ph/How-to-read-a-GAI-vs-FSIQ-gap-on-a-Wechsler-report-09-07](https://telegra.ph/How-to-read-a-GAI-vs-FSIQ-gap-on-a-Wechsler-report-09-07)
+- Telegraph: [https://telegra.ph/GAI-vs-FSIQ-subtest-composition-across-Wechsler-editions-12-05](https://telegra.ph/GAI-vs-FSIQ-subtest-composition-across-Wechsler-editions-12-05)
 - umso.co: [https://wisc-score-notes.umso.co/blog/when-a-wisc-v-report-shows-two-different-ability-numbers](https://wisc-score-notes.umso.co/blog/when-a-wisc-v-report-shows-two-different-ability-numbers)
 - Viesearch: [https://viesearch.com/288hd/gai-vs-iq-calculator](https://viesearch.com/288hd/gai-vs-iq-calculator)
 - webapps.directory: [https://webapps.directory/directory/gaivsiq](https://webapps.directory/directory/gaivsiq)
