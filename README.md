@@ -1,6 +1,6 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-06 · 946 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-07 · 951 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
@@ -215,9 +215,11 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 
 - Flickr: [https://www.flickr.com/people/205209298@N04/](https://www.flickr.com/people/205209298@N04/)
 - Hugging Face Spaces: [https://backlinkrush-dr-band-reader.static.hf.space/](https://backlinkrush-dr-band-reader.static.hf.space/)
+- Neocities: [https://removeaimeta.neocities.org/backlinkrush](https://removeaimeta.neocities.org/backlinkrush)
 - Pearltrees: [https://www.pearltrees.com/backlinkrush/checking-claim-before-you-pay/id111249904](https://www.pearltrees.com/backlinkrush/checking-claim-before-you-pay/id111249904)
 - PlastikMuhur: [https://plastikmuhur.xyz/sites/backlinkrush.com](https://plastikmuhur.xyz/sites/backlinkrush.com)
 - Slides.com: [https://slides.com/backlinkrush/how-to-verify-a-dr-claim-before-you-pay-for-links](https://slides.com/backlinkrush/how-to-verify-a-dr-claim-before-you-pay-for-links)
+- SmartBizTools: [https://smartbiztools.io/ai-tools/backlinkrush/](https://smartbiztools.io/ai-tools/backlinkrush/)
 - dev.to: [https://dev.to/backlinkrush/why-your-new-site-shows-dr-0-and-a-checklist-to-verify-it-3252](https://dev.to/backlinkrush/why-your-new-site-shows-dr-0-and-a-checklist-to-verify-it-3252)
 - huggingface.co: [https://huggingface.co/spaces/backlinkrush/dr-band-reader](https://huggingface.co/spaces/backlinkrush/dr-band-reader)
 - waywuygan.xyz: [https://waywuygan.xyz/sites/backlinkrush.com](https://waywuygan.xyz/sites/backlinkrush.com)
@@ -443,6 +445,7 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Directree: [https://www.directree.io/tool/gai-vs-iq](https://www.directree.io/tool/gai-vs-iq)
 - edgeone.dev: [https://wisc-index-notes.edgeone.dev/](https://wisc-index-notes.edgeone.dev/)
 - gitbook.io: [https://gaivsiq.gitbook.io/gaivsiq-docs](https://gaivsiq.gitbook.io/gaivsiq-docs)
+- gitbook.io: [https://gaivsiq.gitbook.io/gaivsiq-docs/gai-vs-fsiq-subtest-composition-across-wechsler-editions](https://gaivsiq.gitbook.io/gaivsiq-docs/gai-vs-fsiq-subtest-composition-across-wechsler-editions)
 - hf.space: [https://wisc-profile-lab-wisc-v-gai-fsiq-gap.static.hf.space/](https://wisc-profile-lab-wisc-v-gai-fsiq-gap.static.hf.space/)
 - hoo.be: [https://hoo.be/gaivsiq](https://hoo.be/gaivsiq)
 - html.cafe: [https://html.cafe/x47fc1e00](https://html.cafe/x47fc1e00)
@@ -472,6 +475,7 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - simdif.com: [https://wechsler-score-notes.simdif.com/](https://wechsler-score-notes.simdif.com/)
 - site123.me: [https://6af40913d1333.site123.me](https://6af40913d1333.site123.me)
 - Slides.com: [https://slides.com/gaivsiqlab/what-your-iq-score-actually-means-4c50f6](https://slides.com/gaivsiqlab/what-your-iq-score-actually-means-4c50f6)
+- Slides.com: [https://slides.com/gaivsiqlab/gai-vs-fsiq-subtest-composition-by-wechsler-edition](https://slides.com/gaivsiqlab/gai-vs-fsiq-subtest-composition-by-wechsler-edition)
 - smartbiztools.io: [https://smartbiztools.io/ai-tools/gaivsiq/](https://smartbiztools.io/ai-tools/gaivsiq/)
 - smore.com: [https://app.smore.com/n/jufge-gaivsiq-notes](https://app.smore.com/n/jufge-gaivsiq-notes)
 - solo.to: [https://solo.to/gaivsiq](https://solo.to/gaivsiq)
@@ -831,6 +835,7 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Slides.com: [https://slides.com/removeaimeta/linkedin-cr-panel-the-five-fields-and-the-next-upload](https://slides.com/removeaimeta/linkedin-cr-panel-the-five-fields-and-the-next-upload)
 - Slides.com: [https://slides.com/ramshutter/camera-shutter-count](https://slides.com/ramshutter/camera-shutter-count)
 - SmartBizTools: [https://smartbiztools.io/ai-tools/remove-ai-meta/](https://smartbiztools.io/ai-tools/remove-ai-meta/)
+- SaaSHub: [https://www.saashub.com/remove-ai-meta](https://www.saashub.com/remove-ai-meta)
 - startupslab.site: [https://startupslab.site/product/remove-ai-meta](https://startupslab.site/product/remove-ai-meta)
 - straw.page: [https://removeaimeta.straw.page/](https://removeaimeta.straw.page/)
 - systeme.io: [https://8935-hello.systeme.io/removeaimeta/check-photo-metadata-before-uploading](https://8935-hello.systeme.io/removeaimeta/check-photo-metadata-before-uploading)
