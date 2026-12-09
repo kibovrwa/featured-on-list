@@ -1,6 +1,6 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-07 · 951 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-09 · 996 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
@@ -14,7 +14,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Blogger: [https://practicalwebtoolsnotes.blogspot.com/2026/10/the-early-build-order-that-stops-most.html](https://practicalwebtoolsnotes.blogspot.com/2026/10/the-early-build-order-that-stops-most.html)
 - Blogger: [https://practicalwebtoolsnotes.blogspot.com/2026/10/first-stretch-walkthrough-tips-for-100.html](https://practicalwebtoolsnotes.blogspot.com/2026/10/first-stretch-walkthrough-tips-for-100.html)
 - BuildVoyage: [https://buildvoyage.com/products/100-days-at-sea-wiki](https://buildvoyage.com/products/100-days-at-sea-wiki)
-- businessfreedirectory.biz: [https://businessfreedirectory.biz/details.php?id=611411](https://businessfreedirectory.biz/details.php?id=611411)
 - dev.to article: [https://dev.to/dylan_yu_7ffff00b5355942d/content-ops-for-a-small-game-wiki-codes-beginner-walkthrough-as-three-products-40ij](https://dev.to/dylan_yu_7ffff00b5355942d/content-ops-for-a-small-game-wiki-codes-beginner-walkthrough-as-three-products-40ij)
 - Directory Index: [https://directory-index.com/entertainment/100-days-at-sea-wiki-1/](https://directory-index.com/entertainment/100-days-at-sea-wiki-1/)
 - Directree: [https://www.directree.io/tool/100-days-at-sea-wiki](https://www.directree.io/tool/100-days-at-sea-wiki)
@@ -210,6 +209,7 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - write.as: [https://write.as/bz62xgb3oozlr.md](https://write.as/bz62xgb3oozlr.md)
 - yeet.page: [https://clever-wave-db54.yeet.page/](https://clever-wave-db54.yeet.page/)
 - Zenodo: [https://zenodo.org/records/23511579](https://zenodo.org/records/23511579)
+- 3sj3rxheya2y.pastehtml.assoli.site: [https://3sj3rxheya2y.pastehtml.assoli.site/](https://3sj3rxheya2y.pastehtml.assoli.site/)
 
 ## backlinkrush
 
@@ -223,6 +223,14 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - dev.to: [https://dev.to/backlinkrush/why-your-new-site-shows-dr-0-and-a-checklist-to-verify-it-3252](https://dev.to/backlinkrush/why-your-new-site-shows-dr-0-and-a-checklist-to-verify-it-3252)
 - huggingface.co: [https://huggingface.co/spaces/backlinkrush/dr-band-reader](https://huggingface.co/spaces/backlinkrush/dr-band-reader)
 - waywuygan.xyz: [https://waywuygan.xyz/sites/backlinkrush.com](https://waywuygan.xyz/sites/backlinkrush.com)
+- aitoolseekers.com: [https://aitoolseekers.com/tools/backlinkrush](https://aitoolseekers.com/tools/backlinkrush)
+- develif.com: [https://develif.com/s/backlinkrush](https://develif.com/s/backlinkrush)
+- dr-bands-notes.pages.dev: [https://dr-bands-notes.pages.dev/](https://dr-bands-notes.pages.dev/)
+- dr-link-guarantee-checklist-k4q.deed.page: [https://dr-link-guarantee-checklist-k4q.deed.page/](https://dr-link-guarantee-checklist-k4q.deed.page/)
+- paste.carm.cc: [https://paste.carm.cc/sUHbTz](https://paste.carm.cc/sUHbTz)
+- paste.swurl.xyz: [https://paste.swurl.xyz/481693b9022b30cb/index.html](https://paste.swurl.xyz/481693b9022b30cb/index.html)
+- text.is: [https://text.is/domain-rating-checks](https://text.is/domain-rating-checks)
+- viesearch.com: [https://viesearch.com/2bmna](https://viesearch.com/2bmna)
 
 ## bibproof
 
@@ -300,7 +308,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - alivelinks.org: [https://alivelinks.org/Advent-With-Friends-%E2%80%93-Shared-Online-Advent-Calendar_598417.html](https://alivelinks.org/Advent-With-Friends-%E2%80%93-Shared-Online-Advent-Calendar_598417.html)
 - ameblo: [https://ameblo.jp/adventfriendsclub/entry-12986254961.html](https://ameblo.jp/adventfriendsclub/entry-12986254961.html)
 - Blogger: [https://adventcalendarnotes-club.blogspot.com/2026/12/a-practical-checklist-for-making-your.html](https://adventcalendarnotes-club.blogspot.com/2026/12/a-practical-checklist-for-making-your.html)
-- businessfreedirectory.biz: [https://businessfreedirectory.biz/details.php?id=614644](https://businessfreedirectory.biz/details.php?id=614644)
 - dev.to: [https://dev.to/dylan_yu_7ffff00b5355942d/digital-advent-calendar-ideas-for-a-class-or-team-3oln](https://dev.to/dylan_yu_7ffff00b5355942d/digital-advent-calendar-ideas-for-a-class-or-team-3oln)
 - free-weblink.com: [https://free-weblink.com/Advent-With-Friends-%E2%80%93-Shared-Online-Advent-Calendar_302353.html](https://free-weblink.com/Advent-With-Friends-%E2%80%93-Shared-Online-Advent-Calendar_302353.html)
 - GitHub: [https://github.com/kibovrwa/advent-calendar-for-friends](https://github.com/kibovrwa/advent-calendar-for-friends)
@@ -336,6 +343,7 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - tot.page: [https://tot.page/YIbjj0b7dBRKtJc828s3Ew](https://tot.page/YIbjj0b7dBRKtJc828s3Ew)
 - wantguns.dev: [https://bin.wantguns.dev/N2q7Pp.html](https://bin.wantguns.dev/N2q7Pp.html)
 - yeet.page: [https://bold-bird-0d04.yeet.page/](https://bold-bird-0d04.yeet.page/)
+- prn5qbo0z9fd.pastehtml.assoli.site: [https://prn5qbo0z9fd.pastehtml.assoli.site/](https://prn5qbo0z9fd.pastehtml.assoli.site/)
 
 ## easyfaceai.com
 
@@ -496,6 +504,8 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - yeet.page: [https://fast-fish-caba.yeet.page/](https://fast-fish-caba.yeet.page/)
 - Zenodo: [https://doi.org/10.5281/zenodo.22643625](https://doi.org/10.5281/zenodo.22643625)
 - zenodo.org: [https://zenodo.org/records/24126379](https://zenodo.org/records/24126379)
+- seobackdirectory.com: [https://www.seobackdirectory.com/detail/gaivsiq116281](https://www.seobackdirectory.com/detail/gaivsiq116281)
+- x3m65dbepok9.pastehtml.assoli.site: [https://x3m65dbepok9.pastehtml.assoli.site](https://x3m65dbepok9.pastehtml.assoli.site)
 
 ## grokbot.run
 
@@ -687,6 +697,7 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - write.as: [https://write.as/mcihqau0wd2jx.md](https://write.as/mcihqau0wd2jx.md)
 - yeet.md: [https://yeet.md/s/RX34Jy-J](https://yeet.md/s/RX34Jy-J)
 - yeet.page: [https://stupid-star-ca23.yeet.page/](https://stupid-star-ca23.yeet.page/)
+- mpnwlsiz27ww.pastehtml.assoli.site: [https://mpnwlsiz27ww.pastehtml.assoli.site/](https://mpnwlsiz27ww.pastehtml.assoli.site/)
 
 ## reelsongfinder.com
 
@@ -886,6 +897,31 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - www.uneed.best: [https://www.uneed.best/tool/remove-ai-meta](https://www.uneed.best/tool/remove-ai-meta)
 - yeet.page: [https://clever-cloud-bc46.yeet.page/](https://clever-cloud-bc46.yeet.page/)
 - Zenodo: [https://zenodo.org/records/23523082](https://zenodo.org/records/23523082)
+- aibirdview.com: [https://aibirdview.com/tools/remove-ai-meta](https://aibirdview.com/tools/remove-ai-meta)
+- aiunicorn.lol: [https://aiunicorn.lol/tool/remove-ai-meta/](https://aiunicorn.lol/tool/remove-ai-meta/)
+- appfinder.tech: [https://appfinder.tech/apps/remove-ai-meta](https://appfinder.tech/apps/remove-ai-meta)
+- bin.wantguns.dev: [https://bin.wantguns.dev/RTZgxk.html](https://bin.wantguns.dev/RTZgxk.html)
+- c2pa-content-credentials-faq.pages.dev: [https://c2pa-content-credentials-faq.pages.dev/](https://c2pa-content-credentials-faq.pages.dev/)
+- cordium.best: [https://cordium.best/a7pa7tuplw39](https://cordium.best/a7pa7tuplw39)
+- devhunt.org: [https://devhunt.org/tool/remove-ai-meta](https://devhunt.org/tool/remove-ai-meta)
+- dynamite-ai.com: [https://dynamite-ai.com/tools/remove-ai-meta](https://dynamite-ai.com/tools/remove-ai-meta)
+- inite.ai: [https://inite.ai/en/atlas/removeaimeta.com](https://inite.ai/en/atlas/removeaimeta.com)
+- iptc-digital-source-type.pages.dev: [https://iptc-digital-source-type.pages.dev/](https://iptc-digital-source-type.pages.dev/)
+- is-this-image-ai-metadata.surge.sh: [https://is-this-image-ai-metadata.surge.sh/](https://is-this-image-ai-metadata.surge.sh/)
+- kibovrwa.github.io: [https://kibovrwa.github.io/photo-metadata-removal-by-platform/](https://kibovrwa.github.io/photo-metadata-removal-by-platform/)
+- memos.page: [https://memos.page/932e6d41-447c-4a52-815a-254aa67894dd](https://memos.page/932e6d41-447c-4a52-815a-254aa67894dd)
+- photo-metadata-field-guide.surge.sh: [https://photo-metadata-field-guide.surge.sh/](https://photo-metadata-field-guide.surge.sh/)
+- photo-metadata-platforms.phtechgroup.workers.dev: [https://photo-metadata-platforms.phtechgroup.workers.dev/](https://photo-metadata-platforms.phtechgroup.workers.dev/)
+- photo-metadata-remover-checklist-k9w2.deed.page: [https://photo-metadata-remover-checklist-k9w2.deed.page/](https://photo-metadata-remover-checklist-k9w2.deed.page/)
+- seowebtoolkits.com: [https://seowebtoolkits.com/directory/remove-ai-meta](https://seowebtoolkits.com/directory/remove-ai-meta)
+- sharemyclaudemd.com: [https://sharemyclaudemd.com/p/iejPoEAHka](https://sharemyclaudemd.com/p/iejPoEAHka)
+- submitandrank.com: [https://submitandrank.com/tools/remove-ai-meta](https://submitandrank.com/tools/remove-ai-meta)
+- test-a-metadata-cleaner.phtechgroup.workers.dev: [https://test-a-metadata-cleaner.phtechgroup.workers.dev/](https://test-a-metadata-cleaner.phtechgroup.workers.dev/)
+- text.is: [https://text.is/photo-metadata-faq-for-sellers](https://text.is/photo-metadata-faq-for-sellers)
+- viesearch.com: [https://viesearch.com/29v2s/remove-ai-meta-ai-metadata-cleaner-that-runs-in-your-browser](https://viesearch.com/29v2s/remove-ai-meta-ai-metadata-cleaner-that-runs-in-your-browser)
+- featuredaitools.ai: [https://www.featuredaitools.ai/tool/remove-ai-meta/](https://www.featuredaitools.ai/tool/remove-ai-meta/)
+- markdrop.in: [https://www.markdrop.in/iphone-heic-photo-metadata-explained](https://www.markdrop.in/iphone-heic-photo-metadata-explained)
+- ya9uqyrozia2.pastehtml.assoli.site: [https://ya9uqyrozia2.pastehtml.assoli.site/](https://ya9uqyrozia2.pastehtml.assoli.site/)
 
 ## shortsrank.com
 
@@ -1019,6 +1055,19 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - straw.page: [https://webtoolslist.straw.page/](https://webtoolslist.straw.page/)
 - TAAFT: [https://theresanaiforthat.com/@webtoolslist/](https://theresanaiforthat.com/@webtoolslist/)
 - Telegraph: [https://telegra.ph/Browser-tools-grouped-by-the-job-10-17](https://telegra.ph/Browser-tools-grouped-by-the-job-10-17)
+
+
+## nanobanana3.me
+
+- cordium.best: [https://cordium.best/clcl1e9otrr6](https://cordium.best/clcl1e9otrr6)
+- dev.to: [https://dev.to/dylan_yu_7ffff00b5355942d/nano-banana-3-api-pricing-what-one-image-really-costs-at-1k-2k-4k-and-8k-2835](https://dev.to/dylan_yu_7ffff00b5355942d/nano-banana-3-api-pricing-what-one-image-really-costs-at-1k-2k-4k-and-8k-2835)
+- gist.github.com: [https://gist.github.com/kibovrwa/f9a30042d3f8aa657478f63b0930e33e](https://gist.github.com/kibovrwa/f9a30042d3f8aa657478f63b0930e33e)
+- github.com: [https://github.com/kibovrwa/nano-banana-3-prompts](https://github.com/kibovrwa/nano-banana-3-prompts)
+- htmlcast.com: [https://htmlcast.com/p/wtzhfns](https://htmlcast.com/p/wtzhfns)
+- huggingface.co: [https://huggingface.co/nanobanana3](https://huggingface.co/nanobanana3)
+- memos.page: [https://memos.page/5b4ddd78-0e5c-4cfa-b71c-d3a52c2b8c7b](https://memos.page/5b4ddd78-0e5c-4cfa-b71c-d3a52c2b8c7b)
+- nanobanana3.hashnode.dev: [https://nanobanana3.hashnode.dev/nano-banana-3-vs-nano-banana-2-what-actually-changed](https://nanobanana3.hashnode.dev/nano-banana-3-vs-nano-banana-2-what-actually-changed)
+- telegra.ph: [https://telegra.ph/Nano-Banana-3-API-price-per-image-every-channel-compared-December-2026-12-08](https://telegra.ph/Nano-Banana-3-API-price-per-image-every-channel-compared-December-2026-12-08)
 
 ## Other projects
 
