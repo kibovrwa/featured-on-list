@@ -1,19 +1,19 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-09 · 996 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-10 · 991 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
 ## 100daysatsea.com
 
 - ad-links.org: [https://ad-links.org/100-Days-at-Sea-Codes_393268.html](https://ad-links.org/100-Days-at-Sea-Codes_393268.html)
-- AddURL.online: [https://addurl.online/246730](https://addurl.online/246730)
 - alivelinks.org: [https://alivelinks.org/100-Days-at-Sea-Codes_592531.html](https://alivelinks.org/100-Days-at-Sea-Codes_592531.html)
 - bedirectory.com: [https://bedirectory.com/100-Days-at-Sea-Codes_472757.html](https://bedirectory.com/100-Days-at-Sea-Codes_472757.html)
 - Blogger: [https://practicalwebtoolsnotes.blogspot.com/2026/10/how-to-check-and-redeem-100-days-at-sea.html](https://practicalwebtoolsnotes.blogspot.com/2026/10/how-to-check-and-redeem-100-days-at-sea.html)
 - Blogger: [https://practicalwebtoolsnotes.blogspot.com/2026/10/the-early-build-order-that-stops-most.html](https://practicalwebtoolsnotes.blogspot.com/2026/10/the-early-build-order-that-stops-most.html)
 - Blogger: [https://practicalwebtoolsnotes.blogspot.com/2026/10/first-stretch-walkthrough-tips-for-100.html](https://practicalwebtoolsnotes.blogspot.com/2026/10/first-stretch-walkthrough-tips-for-100.html)
 - BuildVoyage: [https://buildvoyage.com/products/100-days-at-sea-wiki](https://buildvoyage.com/products/100-days-at-sea-wiki)
+- businessfreedirectory.biz: [https://businessfreedirectory.biz/details.php?id=611411](https://businessfreedirectory.biz/details.php?id=611411)
 - dev.to article: [https://dev.to/dylan_yu_7ffff00b5355942d/content-ops-for-a-small-game-wiki-codes-beginner-walkthrough-as-three-products-40ij](https://dev.to/dylan_yu_7ffff00b5355942d/content-ops-for-a-small-game-wiki-codes-beginner-walkthrough-as-three-products-40ij)
 - Directory Index: [https://directory-index.com/entertainment/100-days-at-sea-wiki-1/](https://directory-index.com/entertainment/100-days-at-sea-wiki-1/)
 - Directree: [https://www.directree.io/tool/100-days-at-sea-wiki](https://www.directree.io/tool/100-days-at-sea-wiki)
@@ -64,7 +64,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 
 ## astralhoro.com
 
-- AddURL.online: [https://addurl.online/244999](https://addurl.online/244999)
 - AI Social Tools: [https://aisocialtools.co/ai-directory/astralhoro](https://aisocialtools.co/ai-directory/astralhoro)
 - AICatalog: [https://aicatalog.com.ua/tools/astralhoro](https://aicatalog.com.ua/tools/astralhoro)
 - aimaper.com: [https://aimaper.com/tool/astralhoro/](https://aimaper.com/tool/astralhoro/)
@@ -304,10 +303,10 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 
 ## club
 
-- AddURL.online: [https://addurl.online/257736](https://addurl.online/257736)
 - alivelinks.org: [https://alivelinks.org/Advent-With-Friends-%E2%80%93-Shared-Online-Advent-Calendar_598417.html](https://alivelinks.org/Advent-With-Friends-%E2%80%93-Shared-Online-Advent-Calendar_598417.html)
 - ameblo: [https://ameblo.jp/adventfriendsclub/entry-12986254961.html](https://ameblo.jp/adventfriendsclub/entry-12986254961.html)
 - Blogger: [https://adventcalendarnotes-club.blogspot.com/2026/12/a-practical-checklist-for-making-your.html](https://adventcalendarnotes-club.blogspot.com/2026/12/a-practical-checklist-for-making-your.html)
+- businessfreedirectory.biz: [https://businessfreedirectory.biz/details.php?id=614644](https://businessfreedirectory.biz/details.php?id=614644)
 - dev.to: [https://dev.to/dylan_yu_7ffff00b5355942d/digital-advent-calendar-ideas-for-a-class-or-team-3oln](https://dev.to/dylan_yu_7ffff00b5355942d/digital-advent-calendar-ideas-for-a-class-or-team-3oln)
 - free-weblink.com: [https://free-weblink.com/Advent-With-Friends-%E2%80%93-Shared-Online-Advent-Calendar_302353.html](https://free-weblink.com/Advent-With-Friends-%E2%80%93-Shared-Online-Advent-Calendar_302353.html)
 - GitHub: [https://github.com/kibovrwa/advent-calendar-for-friends](https://github.com/kibovrwa/advent-calendar-for-friends)
@@ -347,7 +346,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 
 ## easyfaceai.com
 
-- addurl.online: [https://addurl.online/246866](https://addurl.online/246866)
 - AgentLocker: [https://agentlocker.ai/agent/easyface-ai](https://agentlocker.ai/agent/easyface-ai)
 - AICatalog: [https://aicatalog.com.ua/tool/easyface-ai](https://aicatalog.com.ua/tool/easyface-ai)
 - AIMarketly: [https://www.aimarketly.com/tool/easyface-ai](https://www.aimarketly.com/tool/easyface-ai)
@@ -435,7 +433,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 
 ## gaivsiq.com
 
-- AddURL: [https://addurl.online/244302](https://addurl.online/244302)
 - AI BirdView: [https://aibirdview.com/tools/gaivsiq](https://aibirdview.com/tools/gaivsiq)
 - AI Social Tools: [https://aisocialtools.co/ai-directory/gaivsiq-gai-vs-full-scale-iq-laboratory](https://aisocialtools.co/ai-directory/gaivsiq-gai-vs-full-scale-iq-laboratory)
 - aimaper.com: [https://aimaper.com/tool/gaivsiq/](https://aimaper.com/tool/gaivsiq/)
@@ -551,7 +548,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 
 ## mechangelion.com
 
-- addurl.online: [https://addurl.online/251578](https://addurl.online/251578)
 - ameblo.jp: [https://ameblo.jp/mechangelion-fan/entry-12982732314.html](https://ameblo.jp/mechangelion-fan/entry-12982732314.html)
 - bio.site: [https://bio.site/mechangelion](https://bio.site/mechangelion)
 - carrd.co: [https://mechangelion-guide.carrd.co/](https://mechangelion-guide.carrd.co/)
@@ -701,7 +697,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 
 ## reelsongfinder.com
 
-- addurl.online: [https://addurl.online/246834](https://addurl.online/246834)
 - agenthivex.com: [https://agenthivex.com/agent/reelsongfinder](https://agenthivex.com/agent/reelsongfinder)
 - aicatalog.com.ua: [https://aicatalog.com.ua/tool/reelsongfinder](https://aicatalog.com.ua/tool/reelsongfinder)
 - aigclist.com: [https://aigclist.com/item/reel-song-finder](https://aigclist.com/item/reel-song-finder)
@@ -1059,6 +1054,8 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 
 ## nanobanana3.me
 
+- Hugging Face Static Space: [https://nanobanana3-nano-banana-3-prompts.static.hf.space/](https://nanobanana3-nano-banana-3-prompts.static.hf.space/)
+
 - cordium.best: [https://cordium.best/clcl1e9otrr6](https://cordium.best/clcl1e9otrr6)
 - dev.to: [https://dev.to/dylan_yu_7ffff00b5355942d/nano-banana-3-api-pricing-what-one-image-really-costs-at-1k-2k-4k-and-8k-2835](https://dev.to/dylan_yu_7ffff00b5355942d/nano-banana-3-api-pricing-what-one-image-really-costs-at-1k-2k-4k-and-8k-2835)
 - gist.github.com: [https://gist.github.com/kibovrwa/f9a30042d3f8aa657478f63b0930e33e](https://gist.github.com/kibovrwa/f9a30042d3f8aa657478f63b0930e33e)
@@ -1071,7 +1068,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 
 ## Other projects
 
-- addurl.online: [https://addurl.online/251556](https://addurl.online/251556)
 - Blogger: [https://practicalwebtoolsnotes.blogspot.com/](https://practicalwebtoolsnotes.blogspot.com/)
 - develif.com: [https://develif.com/s/alternatives-wiki](https://develif.com/s/alternatives-wiki)
 - github.com: [https://github.com/kibovrwa/awesome-browser-tools-by-job](https://github.com/kibovrwa/awesome-browser-tools-by-job)
