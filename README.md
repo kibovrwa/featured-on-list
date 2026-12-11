@@ -1,6 +1,6 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-10 · 991 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-11 · 997 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
@@ -470,6 +470,12 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - note.com: [https://note.com/gaivsiq/n/nb2a39c5cd00c](https://note.com/gaivsiq/n/nb2a39c5cd00c)
 - OER World Map: [https://oerworldmap.org/resource/urn:uuid:a7b7a3b6-baa9-451b-8654-a3ae2f4bc5a9](https://oerworldmap.org/resource/urn:uuid:a7b7a3b6-baa9-451b-8654-a3ae2f4bc5a9)
 - pages.dev: [https://wisc-v-index-notes.pages.dev/](https://wisc-v-index-notes.pages.dev/)
+- pages.dev: [https://gai-calculator-guide.pages.dev/](https://gai-calculator-guide.pages.dev/)
+- pages.dev: [https://wechsler-index-calculator-guide.pages.dev/](https://wechsler-index-calculator-guide.pages.dev/)
+- pages.dev: [https://cpi-vs-gai-calculator-guide.pages.dev/](https://cpi-vs-gai-calculator-guide.pages.dev/)
+- github.io: [https://kibovrwa.github.io/gai-vs-iq-report-notes/](https://kibovrwa.github.io/gai-vs-iq-report-notes/)
+- github.io: [https://kibovrwa.github.io/index-scores-classroom-notes/](https://kibovrwa.github.io/index-scores-classroom-notes/)
+- github.io: [https://kibovrwa.github.io/gai-cpi-split-reading/](https://kibovrwa.github.io/gai-cpi-split-reading/)
 - PlastikMuhur: [https://plastikmuhur.xyz/sites/gaivsiq.com](https://plastikmuhur.xyz/sites/gaivsiq.com)
 - posteezy.com: [https://posteezy.com/if-general-ability-index-sits-above-full-scale-iq](https://posteezy.com/if-general-ability-index-sits-above-full-scale-iq)
 - ProductWatch: [https://productwatch.io/products/gaivsiq-1](https://productwatch.io/products/gaivsiq-1)
