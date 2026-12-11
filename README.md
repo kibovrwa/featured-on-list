@@ -1,6 +1,6 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-11 · 997 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-11 · 998 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
@@ -386,6 +386,7 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - LaunchFree: [https://launchfree.io/listings/easyface-ai.html](https://launchfree.io/listings/easyface-ai.html)
 - launchsignal.ai: [https://launchsignal.ai/l/easyface-ai](https://launchsignal.ai/l/easyface-ai)
 - linkcentre.com: [https://www.linkcentre.com/review/1730007/easyfaceai-com-face-shape](https://www.linkcentre.com/review/1730007/easyfaceai-com-face-shape)
+- linkcentre.com: [https://www.linkcentre.com/lifestyle-fashion/beauty/](https://www.linkcentre.com/lifestyle-fashion/beauty/)
 - Lovable: [https://easyface-hair-studio.lovable.app/](https://easyface-hair-studio.lovable.app/)
 - magicly.bio: [https://magicly.bio/easyfaceai](https://magicly.bio/easyfaceai)
 - mataroa.blog: [https://easyfaceai.mataroa.blog/blog/trying-bangs-on-your-own-photo-with-ai/](https://easyfaceai.mataroa.blog/blog/trying-bangs-on-your-own-photo-with-ai/)
