@@ -1,6 +1,6 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-11 · 998 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-11 · 1015 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
@@ -231,6 +231,23 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - text.is: [https://text.is/domain-rating-checks](https://text.is/domain-rating-checks)
 - viesearch.com: [https://viesearch.com/2bmna](https://viesearch.com/2bmna)
 
+- pages.dev: [https://vet-guest-post-sites-dr.pages.dev/](https://vet-guest-post-sites-dr.pages.dev/)
+- github.io: [https://kibovrwa.github.io/how-to-check-domain-rating/dr-competitor-benchmark/](https://kibovrwa.github.io/how-to-check-domain-rating/dr-competitor-benchmark/)
+- pages.dev: [https://dr-da-authority-score-compared.pages.dev/](https://dr-da-authority-score-compared.pages.dev/)
+- github.io: [https://kibovrwa.github.io/how-to-check-domain-rating/dr-logarithmic-scale-notes/](https://kibovrwa.github.io/how-to-check-domain-rating/dr-logarithmic-scale-notes/)
+- pages.dev: [https://why-did-my-dr-drop.pages.dev/](https://why-did-my-dr-drop.pages.dev/)
+- pages.dev: [https://new-domain-first-90-days.pages.dev/](https://new-domain-first-90-days.pages.dev/)
+- github.io: [https://kibovrwa.github.io/how-to-check-domain-rating/buying-backlinks-red-flags/](https://kibovrwa.github.io/how-to-check-domain-rating/buying-backlinks-red-flags/)
+- pages.dev: [https://how-guest-post-prices-work.pages.dev/](https://how-guest-post-prices-work.pages.dev/)
+- github.io: [https://kibovrwa.github.io/how-to-check-domain-rating/link-building-package-models/](https://kibovrwa.github.io/how-to-check-domain-rating/link-building-package-models/)
+- pages.dev: [https://seo-refund-clause-guide.pages.dev/](https://seo-refund-clause-guide.pages.dev/)
+- github.io: [https://kibovrwa.github.io/how-to-check-domain-rating/measurable-seo-deliverables/](https://kibovrwa.github.io/how-to-check-domain-rating/measurable-seo-deliverables/)
+- pages.dev: [https://minimum-dr-requirements.pages.dev/](https://minimum-dr-requirements.pages.dev/)
+- workers.dev: [https://referring-domains-vs-backlinks.phtechgroup.workers.dev/](https://referring-domains-vs-backlinks.phtechgroup.workers.dev/)
+- workers.dev: [https://free-link-data-notes.phtechgroup.workers.dev/](https://free-link-data-notes.phtechgroup.workers.dev/)
+- github.io: [https://kibovrwa.github.io/how-to-check-domain-rating/reporting-dr-to-clients/](https://kibovrwa.github.io/how-to-check-domain-rating/reporting-dr-to-clients/)
+- pages.dev: [https://saas-launch-authority-notes.pages.dev/](https://saas-launch-authority-notes.pages.dev/)
+- github.io: [https://kibovrwa.github.io/how-to-check-domain-rating/](https://kibovrwa.github.io/how-to-check-domain-rating/)
 ## bibproof
 
 - html.cafe: [https://html.cafe/xe2bf993b](https://html.cafe/xe2bf993b)
