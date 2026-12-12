@@ -1,6 +1,6 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-11 · 1015 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-12 · 1090 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
@@ -527,6 +527,21 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - zenodo.org: [https://zenodo.org/records/24126379](https://zenodo.org/records/24126379)
 - seobackdirectory.com: [https://www.seobackdirectory.com/detail/gaivsiq116281](https://www.seobackdirectory.com/detail/gaivsiq116281)
 - x3m65dbepok9.pastehtml.assoli.site: [https://x3m65dbepok9.pastehtml.assoli.site](https://x3m65dbepok9.pastehtml.assoli.site)
+- pages.dev: [https://verbal-comprehension-index-guide.pages.dev/](https://verbal-comprehension-index-guide.pages.dev/)
+- pages.dev: [https://fluid-reasoning-index-guide.pages.dev/](https://fluid-reasoning-index-guide.pages.dev/)
+- pages.dev: [https://processing-speed-index-guide.pages.dev/](https://processing-speed-index-guide.pages.dev/)
+- github.io: [https://kibovrwa.github.io/fri-classroom-notes/](https://kibovrwa.github.io/fri-classroom-notes/)
+- github.io: [https://kibovrwa.github.io/vci-parent-reading-notes/](https://kibovrwa.github.io/vci-parent-reading-notes/)
+- github.io: [https://kibovrwa.github.io/psi-timed-work-notes/](https://kibovrwa.github.io/psi-timed-work-notes/)
+- pages.dev: [https://working-memory-index-guide.pages.dev/](https://working-memory-index-guide.pages.dev/)
+- github.io: [https://kibovrwa.github.io/wmi-instruction-notes/](https://kibovrwa.github.io/wmi-instruction-notes/)
+- pages.dev: [https://visual-spatial-index-guide.pages.dev/](https://visual-spatial-index-guide.pages.dev/)
+- github.io: [https://kibovrwa.github.io/vsi-hands-on-notes/](https://kibovrwa.github.io/vsi-hands-on-notes/)
+- pages.dev: [https://perceptual-reasoning-index-guide.pages.dev/](https://perceptual-reasoning-index-guide.pages.dev/)
+- github.io: [https://kibovrwa.github.io/wais-pri-profile-notes/](https://kibovrwa.github.io/wais-pri-profile-notes/)
+- pages.dev: [https://wisc-v-block-design-guide.pages.dev/](https://wisc-v-block-design-guide.pages.dev/)
+- pages.dev: [https://matrix-reasoning-score-guide.pages.dev/](https://matrix-reasoning-score-guide.pages.dev/)
+- pages.dev: [https://visual-puzzles-index-guide.pages.dev/](https://visual-puzzles-index-guide.pages.dev/)
 
 ## grokbot.run
 
@@ -941,6 +956,27 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - featuredaitools.ai: [https://www.featuredaitools.ai/tool/remove-ai-meta/](https://www.featuredaitools.ai/tool/remove-ai-meta/)
 - markdrop.in: [https://www.markdrop.in/iphone-heic-photo-metadata-explained](https://www.markdrop.in/iphone-heic-photo-metadata-explained)
 - ya9uqyrozia2.pastehtml.assoli.site: [https://ya9uqyrozia2.pastehtml.assoli.site/](https://ya9uqyrozia2.pastehtml.assoli.site/)
+- pages.dev: [https://chatgpt-image-metadata-explained.pages.dev/](https://chatgpt-image-metadata-explained.pages.dev/)
+- pages.dev: [https://check-content-credentials-guide.pages.dev/](https://check-content-credentials-guide.pages.dev/)
+- pages.dev: [https://ai-photo-metadata-remover-guide.pages.dev/](https://ai-photo-metadata-remover-guide.pages.dev/)
+- pages.dev: [https://instagram-ai-info-label-guide.pages.dev/](https://instagram-ai-info-label-guide.pages.dev/)
+- pages.dev: [https://pdf-metadata-before-sending.pages.dev/](https://pdf-metadata-before-sending.pages.dev/)
+- pages.dev: [https://photographer-delivery-metadata-checklist.pages.dev/](https://photographer-delivery-metadata-checklist.pages.dev/)
+- pages.dev: [https://png-metadata-chunks-guide.pages.dev/](https://png-metadata-chunks-guide.pages.dev/)
+- pages.dev: [https://xmp-iptc-fields-explained.pages.dev/](https://xmp-iptc-fields-explained.pages.dev/)
+- github.io: [https://kibovrwa.github.io/photo-metadata-removal-by-platform/batch-image-metadata-workflow/](https://kibovrwa.github.io/photo-metadata-removal-by-platform/batch-image-metadata-workflow/)
+- github.io: [https://kibovrwa.github.io/photo-metadata-removal-by-platform/c2pa-manifest-removal-notes/](https://kibovrwa.github.io/photo-metadata-removal-by-platform/c2pa-manifest-removal-notes/)
+- github.io: [https://kibovrwa.github.io/photo-metadata-removal-by-platform/iphone-heic-location-cleanup/](https://kibovrwa.github.io/photo-metadata-removal-by-platform/iphone-heic-location-cleanup/)
+- github.io: [https://kibovrwa.github.io/screenshot-vs-ai-metadata/](https://kibovrwa.github.io/screenshot-vs-ai-metadata/)
+- github.io: [https://kibovrwa.github.io/photo-metadata-removal-by-platform/sd-png-parameters-notes/](https://kibovrwa.github.io/photo-metadata-removal-by-platform/sd-png-parameters-notes/)
+- github.io: [https://kibovrwa.github.io/photo-metadata-removal-by-platform/synthid-vs-metadata-notes/](https://kibovrwa.github.io/photo-metadata-removal-by-platform/synthid-vs-metadata-notes/)
+- workers.dev: [https://instagram-ai-label-still-showing.phtechgroup.workers.dev/](https://instagram-ai-label-still-showing.phtechgroup.workers.dev/)
+- workers.dev: [https://product-photo-metadata-sellers.phtechgroup.workers.dev/](https://product-photo-metadata-sellers.phtechgroup.workers.dev/)
+- workers.dev: [https://webp-metadata-cleanup.phtechgroup.workers.dev/](https://webp-metadata-cleanup.phtechgroup.workers.dev/)
+- workers.dev: [https://content-credentials-primer.phtechgroup.workers.dev/](https://content-credentials-primer.phtechgroup.workers.dev/)
+- midjourney-download-metadata.deed.page: [https://midjourney-download-metadata.deed.page/](https://midjourney-download-metadata.deed.page/)
+- word-doc-metadata-notes.deed.page: [https://word-doc-metadata-notes.deed.page/](https://word-doc-metadata-notes.deed.page/)
+- text.is: [https://text.is/comfyui-workflow-metadata-in-png](https://text.is/comfyui-workflow-metadata-in-png)
 
 ## shortsrank.com
 
@@ -1089,6 +1125,52 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - memos.page: [https://memos.page/5b4ddd78-0e5c-4cfa-b71c-d3a52c2b8c7b](https://memos.page/5b4ddd78-0e5c-4cfa-b71c-d3a52c2b8c7b)
 - nanobanana3.hashnode.dev: [https://nanobanana3.hashnode.dev/nano-banana-3-vs-nano-banana-2-what-actually-changed](https://nanobanana3.hashnode.dev/nano-banana-3-vs-nano-banana-2-what-actually-changed)
 - telegra.ph: [https://telegra.ph/Nano-Banana-3-API-price-per-image-every-channel-compared-December-2026-12-08](https://telegra.ph/Nano-Banana-3-API-price-per-image-every-channel-compared-December-2026-12-08)
+
+## markdownview.app
+
+- pages.dev: [https://open-md-file-guide.pages.dev/](https://open-md-file-guide.pages.dev/)
+- pages.dev: [https://markdown-pdf-page-setup.pages.dev/](https://markdown-pdf-page-setup.pages.dev/)
+- pages.dev: [https://markdown-to-word-handoff.pages.dev/](https://markdown-to-word-handoff.pages.dev/)
+- pages.dev: [https://mermaid-flowchart-primer.pages.dev/](https://mermaid-flowchart-primer.pages.dev/)
+- pages.dev: [https://markdown-table-to-excel.pages.dev/](https://markdown-table-to-excel.pages.dev/)
+- pages.dev: [https://markdown-math-katex-notes.pages.dev/](https://markdown-math-katex-notes.pages.dev/)
+- pages.dev: [https://long-markdown-reading.pages.dev/](https://long-markdown-reading.pages.dev/)
+- pages.dev: [https://readme-checklist-notes.pages.dev/](https://readme-checklist-notes.pages.dev/)
+- github.io: [https://kibovrwa.github.io/markdown-print-settings/](https://kibovrwa.github.io/markdown-print-settings/)
+- workers.dev: [https://gfm-cheatsheet-notes.phtechgroup.workers.dev/](https://gfm-cheatsheet-notes.phtechgroup.workers.dev/)
+- workers.dev: [https://private-markdown-preview.phtechgroup.workers.dev/](https://private-markdown-preview.phtechgroup.workers.dev/)
+- memos.page: [https://memos.page/cc192e4b-4776-4190-96ed-a7f64703545c](https://memos.page/cc192e4b-4776-4190-96ed-a7f64703545c)
+- markdrop.in: [https://www.markdrop.in/aBuVdV3](https://www.markdrop.in/aBuVdV3)
+- stq7l6oocz9e.pastehtml.assoli.site: [https://stq7l6oocz9e.pastehtml.assoli.site](https://stq7l6oocz9e.pastehtml.assoli.site)
+- pages.dev: [https://mermaid-sequence-api-docs.pages.dev/](https://mermaid-sequence-api-docs.pages.dev/)
+- pages.dev: [https://markdown-to-html-notes.pages.dev/](https://markdown-to-html-notes.pages.dev/)
+- pages.dev: [https://ai-reply-markdown-cleanup.pages.dev/](https://ai-reply-markdown-cleanup.pages.dev/)
+- workers.dev: [https://mermaid-gantt-plans.phtechgroup.workers.dev/](https://mermaid-gantt-plans.phtechgroup.workers.dev/)
+- workers.dev: [https://markdown-folder-reading.phtechgroup.workers.dev/](https://markdown-folder-reading.phtechgroup.workers.dev/)
+
+## usvirtualstaging.com
+
+- dev.to: [https://dev.to/usvirtualstaging/what-a-virtual-staging-job-should-hand-back-a-file-level-checklist-for-listing-photos-5111](https://dev.to/usvirtualstaging/what-a-virtual-staging-job-should-hand-back-a-file-level-checklist-for-listing-photos-5111)
+- velog.io: [https://velog.io/@usvirtualstaging/The-constraint-is-the-product-how-to-tell-a-staged-listing-photo-from-a-renovated-one](https://velog.io/@usvirtualstaging/The-constraint-is-the-product-how-to-tell-a-staged-listing-photo-from-a-renovated-one)
+- github.com: [https://github.com/kibovrwa/mls-virtual-staging-disclosure-rules](https://github.com/kibovrwa/mls-virtual-staging-disclosure-rules)
+- gist.github.com: [https://gist.github.com/kibovrwa/4797ca4bdfe726f339959e4659031873](https://gist.github.com/kibovrwa/4797ca4bdfe726f339959e4659031873)
+- pages.dev: [https://mls-virtual-staging-label-wording-guide.pages.dev/](https://mls-virtual-staging-label-wording-guide.pages.dev/)
+- pages.dev: [https://virtual-staging-legal-checks-for-agents.pages.dev/](https://virtual-staging-legal-checks-for-agents.pages.dev/)
+- pages.dev: [https://virtual-staging-tool-comparison-notes.pages.dev/](https://virtual-staging-tool-comparison-notes.pages.dev/)
+- pages.dev: [https://arizona-altered-photo-watermark-notes.pages.dev/](https://arizona-altered-photo-watermark-notes.pages.dev/)
+- pages.dev: [https://california-ab723-photo-checklist.pages.dev/](https://california-ab723-photo-checklist.pages.dev/)
+- pages.dev: [https://virtual-staging-software-checklist-7.pages.dev/](https://virtual-staging-software-checklist-7.pages.dev/)
+- pages.dev: [https://staged-listing-photo-cost-worksheet.pages.dev/](https://staged-listing-photo-cost-worksheet.pages.dev/)
+- github.io: [https://kibovrwa.github.io/cvr-mls-virtually-staged-notes/](https://kibovrwa.github.io/cvr-mls-virtually-staged-notes/)
+- github.io: [https://kibovrwa.github.io/staged-kitchen-photo-limits/](https://kibovrwa.github.io/staged-kitchen-photo-limits/)
+- github.io: [https://kibovrwa.github.io/free-staging-preview-notes/](https://kibovrwa.github.io/free-staging-preview-notes/)
+- workers.dev: [https://virtual-staging-caption-templates.phtechgroup.workers.dev/](https://virtual-staging-caption-templates.phtechgroup.workers.dev/)
+- workers.dev: [https://prepaid-vs-monthly-staging-plans.phtechgroup.workers.dev/](https://prepaid-vs-monthly-staging-plans.phtechgroup.workers.dev/)
+- telegra.ph: [https://telegra.ph/Virtually-Staged-label-wording-a-cheat-sheet-for-three-MLS-boards-12-11](https://telegra.ph/Virtually-Staged-label-wording-a-cheat-sheet-for-three-MLS-boards-12-11)
+- telegra.ph: [https://telegra.ph/Kitchen-photo-for-a-listing-staging-a-kitchen-vs-previewing-a-remodel-12-11](https://telegra.ph/Kitchen-photo-for-a-listing-staging-a-kitchen-vs-previewing-a-remodel-12-11)
+- rentry.co: [https://rentry.co/q8qc28x3](https://rentry.co/q8qc28x3)
+- github.com: [https://github.com/kibovrwa/empty-room-photo-checklist](https://github.com/kibovrwa/empty-room-photo-checklist)
+- gist.github.com: [https://gist.github.com/kibovrwa/92737b22bf43cedff0179b12463b8a0a](https://gist.github.com/kibovrwa/92737b22bf43cedff0179b12463b8a0a)
 
 ## Other projects
 
