@@ -1,6 +1,6 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-12 · 1090 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-13 · 1087 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
@@ -33,7 +33,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - meweblink.com: [https://meweblink.com/directory/?q=100daysatsea](https://meweblink.com/directory/?q=100daysatsea)
 - NewName.ai: [https://newname.ai/products/100-days-at-sea-wiki](https://newname.ai/products/100-days-at-sea-wiki)
 - NoiseDaohang: [https://noisedaohang.netlify.app/tougao/](https://noisedaohang.netlify.app/tougao/)
-- OSF: [https://osf.io/3t52m/wiki](https://osf.io/3t52m/wiki)
 - Pearltrees: [https://www.pearltrees.com/100daysatsea](https://www.pearltrees.com/100daysatsea)
 - PeerPush: [https://peerpush.com/p/100-days-at-sea-wiki](https://peerpush.com/p/100-days-at-sea-wiki)
 - PlastikMuhur: [https://plastikmuhur.xyz/sites/www.100daysatsea.com](https://plastikmuhur.xyz/sites/www.100daysatsea.com)
@@ -396,7 +395,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - htmlcast.com: [https://htmlcast.com/p/easyface-read-your-face-shape](https://htmlcast.com/p/easyface-read-your-face-shape)
 - Hugging Face Spaces: [https://removeaimeta-easyface-notes.static.hf.space/](https://removeaimeta-easyface-notes.static.hf.space/)
 - Ignitae: [https://ignitae.com/p/easyface-ai](https://ignitae.com/p/easyface-ai)
-- ignitae.com: [https://ignitae.com/p/easyface-ai-f7gx](https://ignitae.com/p/easyface-ai-f7gx)
 - Joinly: [https://www.joinly.xyz/startups/easyfaceai-com](https://www.joinly.xyz/startups/easyfaceai-com)
 - justlink.org: [https://www.justlink.org/details.php?id=439830](https://www.justlink.org/details.php?id=439830)
 - JustPaste.it: [https://justpaste.it/izyyz](https://justpaste.it/izyyz)
@@ -992,7 +990,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Medium: [https://medium.com/@hello_43044/how-to-write-the-on-screen-claim-for-each-rank-in-a-countdown-short-736c7476b039](https://medium.com/@hello_43044/how-to-write-the-on-screen-claim-for-each-rank-in-a-countdown-short-736c7476b039)
 - NewName.ai: [https://newname.ai/products/shortsrank](https://newname.ai/products/shortsrank)
 - NoiseDaohang: [https://noisedaohang.netlify.app/tougao/](https://noisedaohang.netlify.app/tougao/)
-- OSF: [https://osf.io/abf2h/wiki](https://osf.io/abf2h/wiki)
 - Pearltrees: [https://www.pearltrees.com/shortsrank](https://www.pearltrees.com/shortsrank)
 - PeerPush: [https://peerpush.com/p/shortsrank](https://peerpush.com/p/shortsrank)
 - PlastikMuhur: [https://plastikmuhur.xyz/sites/shortsrank.com](https://plastikmuhur.xyz/sites/shortsrank.com)
