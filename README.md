@@ -1,6 +1,6 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-14 · 1093 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-14 · 1098 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
@@ -248,9 +248,14 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 
 ## bazibrief.com
 
+- deed.page: [https://bazi-hidden-stems-guide-q4m7.deed.page/](https://bazi-hidden-stems-guide-q4m7.deed.page/)
 - GitHub Gist: [https://gist.github.com/kibovrwa/cce170a9621ff276e1b78d9a6c622bf0](https://gist.github.com/kibovrwa/cce170a9621ff276e1b78d9a6c622bf0)
 - GitHub Pages: [https://kibovrwa.github.io/bazi-true-solar-time/](https://kibovrwa.github.io/bazi-true-solar-time/)
+- ht-ml.app: [https://c75622e3.ht-ml.app/](https://c75622e3.ht-ml.app/)
 - markdrop.in: [https://markdrop.in/bazi-glossary-twenty-terms](https://markdrop.in/bazi-glossary-twenty-terms)
+- memos.page: [https://memos.page/0a75c1c3-2614-453e-b843-e14a07f98f1b](https://memos.page/0a75c1c3-2614-453e-b843-e14a07f98f1b)
+- pastehtml.assoli.site: [https://y78j74t15pt1.pastehtml.assoli.site/](https://y78j74t15pt1.pastehtml.assoli.site/)
+- surge.sh: [https://bazi-daylight-saving-notes.surge.sh/](https://bazi-daylight-saving-notes.surge.sh/)
 - Telegraph: [https://telegra.ph/Why-your-birth-time-has-to-be-corrected-to-true-solar-time-before-reading-a-BaZi-chart-12-14](https://telegra.ph/Why-your-birth-time-has-to-be-corrected-to-true-solar-time-before-reading-a-BaZi-chart-12-14)
 - text.is: [https://text.is/bazi-li-chun-and-23-00-day-change](https://text.is/bazi-li-chun-and-23-00-day-change)
 - tot.page: [https://tot.page/LBb9BLcymKqHkDD0frV1Ag](https://tot.page/LBb9BLcymKqHkDD0frV1Ag)
