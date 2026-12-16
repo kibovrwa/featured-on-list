@@ -1,12 +1,11 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-14 · 1098 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-16 · 1084 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
 ## 100daysatsea.com
 
-- ad-links.org: [https://ad-links.org/100-Days-at-Sea-Codes_393268.html](https://ad-links.org/100-Days-at-Sea-Codes_393268.html)
 - alivelinks.org: [https://alivelinks.org/100-Days-at-Sea-Codes_592531.html](https://alivelinks.org/100-Days-at-Sea-Codes_592531.html)
 - bedirectory.com: [https://bedirectory.com/100-Days-at-Sea-Codes_472757.html](https://bedirectory.com/100-Days-at-Sea-Codes_472757.html)
 - Blogger: [https://practicalwebtoolsnotes.blogspot.com/2026/10/how-to-check-and-redeem-100-days-at-sea.html](https://practicalwebtoolsnotes.blogspot.com/2026/10/how-to-check-and-redeem-100-days-at-sea.html)
@@ -20,13 +19,11 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - free-weblink.com: [https://free-weblink.com/100-Days-at-Sea-Codes_299009.html](https://free-weblink.com/100-Days-at-Sea-Codes_299009.html)
 - GitHub: [https://github.com/kibovrwa/100-days-at-sea-codes-guide](https://github.com/kibovrwa/100-days-at-sea-codes-guide)
 - jayde.com: [https://www.jayde.com/profiles/01895856](https://www.jayde.com/profiles/01895856)
-- jet-links.com: [https://jet-links.com/100-Days-at-Sea-Codes_418588.html](https://jet-links.com/100-Days-at-Sea-Codes_418588.html)
 - Joinly: [https://www.joinly.xyz/startups/www-100daysatsea-com](https://www.joinly.xyz/startups/www-100daysatsea-com)
 - justlink.org: [https://justlink.org/details.php?id=439763](https://justlink.org/details.php?id=439763)
 - LaunchFree: [https://launchfree.io/listings/100-days-at-sea-wiki.html](https://launchfree.io/listings/100-days-at-sea-wiki.html)
 - Launchtory: [https://launchtory.com/projects/100daysatsea](https://launchtory.com/projects/100daysatsea)
 - ldmstudio.com: [https://www.directory.ldmstudio.com/100-days-at-sea-wiki-744357.html](https://www.directory.ldmstudio.com/100-days-at-sea-wiki-744357.html)
-- link-boy.org: [https://link-boy.org/details.php?id=379249](https://link-boy.org/details.php?id=379249)
 - link-man.org: [https://link-man.org/100-Days-at-Sea-Codes_419586.html](https://link-man.org/100-Days-at-Sea-Codes_419586.html)
 - Lovable: [https://days-at-sea-codes.lovable.app/](https://days-at-sea-codes.lovable.app/)
 - magicly.bio: [https://magicly.bio/100daysatsea](https://magicly.bio/100daysatsea)
@@ -159,7 +156,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Rentry: [https://rentry.co/astralhoro-synastry-guide](https://rentry.co/astralhoro-synastry-guide)
 - rentry.co: [https://rentry.co/astralhoro-aries-moon-rising](https://rentry.co/astralhoro-aries-moon-rising)
 - SaaSHub: [https://www.saashub.com/astralhoro](https://www.saashub.com/astralhoro)
-- sharemyclaudemd.com: [https://sharemyclaudemd.com/p/2gzLPh9VFd](https://sharemyclaudemd.com/p/2gzLPh9VFd)
 - showmysites.com: [https://www.showmysites.com/astralhoro/astralhoro/](https://www.showmysites.com/astralhoro/astralhoro/)
 - siftfox.com: [https://siftfox.com/tool/astralhoro](https://siftfox.com/tool/astralhoro)
 - simdif.com: [https://astral-moon-notes.simdif.com/](https://astral-moon-notes.simdif.com/)
@@ -211,7 +207,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 
 ## backlinkrush
 
-- aitoolseekers.com: [https://aitoolseekers.com/tools/backlinkrush](https://aitoolseekers.com/tools/backlinkrush)
 - carm.cc: [https://paste.carm.cc/sUHbTz](https://paste.carm.cc/sUHbTz)
 - Cloudflare Pages (satellite): [https://vet-guest-post-sites-dr.pages.dev/](https://vet-guest-post-sites-dr.pages.dev/)
 - Cloudflare Pages (satellite): [https://dr-da-authority-score-compared.pages.dev/](https://dr-da-authority-score-compared.pages.dev/)
@@ -342,7 +337,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Google Sites: [https://sites.google.com/view/adventcalendarwithfriendsguide](https://sites.google.com/view/adventcalendarwithfriendsguide)
 - jayde.com: [https://www.jayde.com/profiles/01902147](https://www.jayde.com/profiles/01902147)
 - justlink.org: [https://justlink.org/details.php?id=442740](https://justlink.org/details.php?id=442740)
-- link-boy.org: [https://link-boy.org/details.php?id=381238](https://link-boy.org/details.php?id=381238)
 - link-man.org: [https://link-man.org/Advent-With-Friends-%E2%80%93-Shared-Online-Advent-Calendar_422284.html](https://link-man.org/Advent-With-Friends-%E2%80%93-Shared-Online-Advent-Calendar_422284.html)
 - magicly.bio: [https://magicly.bio/adventwithfriends](https://magicly.bio/adventwithfriends)
 - Pearltrees: [https://www.pearltrees.com/adventfriendsclub/item844257612](https://www.pearltrees.com/adventfriendsclub/item844257612)
@@ -367,7 +361,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - markdrop.in: [https://www.markdrop.in/heic-jpg-henkan-memo](https://www.markdrop.in/heic-jpg-henkan-memo)
 - memos.page: [https://memos.page/a8cb2431-477a-47f4-9a89-9391cd4995d6](https://memos.page/a8cb2431-477a-47f4-9a89-9391cd4995d6)
 - rehost.page: [https://generously-gracie-615.rehost.page/](https://generously-gracie-615.rehost.page/)
-- sharemyclaudemd.com: [https://sharemyclaudemd.com/p/LBWFE-4oJx](https://sharemyclaudemd.com/p/LBWFE-4oJx)
 - text.is: [https://text.is/gazo-format-memo-dotih](https://text.is/gazo-format-memo-dotih)
 - tot.page: [https://tot.page/YIbjj0b7dBRKtJc828s3Ew](https://tot.page/YIbjj0b7dBRKtJc828s3Ew)
 - wantguns.dev: [https://bin.wantguns.dev/N2q7Pp.html](https://bin.wantguns.dev/N2q7Pp.html)
@@ -528,7 +521,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - SaaSHub: [https://www.saashub.com/gaivsiq](https://www.saashub.com/gaivsiq)
 - SaaSHub: [https://www.saashub.com/gaivsiq-alternatives](https://www.saashub.com/gaivsiq-alternatives)
 - seobackdirectory.com: [https://www.seobackdirectory.com/detail/gaivsiq116281](https://www.seobackdirectory.com/detail/gaivsiq116281)
-- sharemyclaudemd.com: [https://sharemyclaudemd.com/p/CUV-dX3CfP](https://sharemyclaudemd.com/p/CUV-dX3CfP)
 - simdif.com: [https://wechsler-score-notes.simdif.com/](https://wechsler-score-notes.simdif.com/)
 - site123.me: [https://6af40913d1333.site123.me](https://6af40913d1333.site123.me)
 - Slides.com: [https://slides.com/gaivsiqlab/what-your-iq-score-actually-means-4c50f6](https://slides.com/gaivsiqlab/what-your-iq-score-actually-means-4c50f6)
@@ -577,7 +569,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - posteezy.com: [https://posteezy.com/what-do-when-desktop-ai-assistant-stops-responding](https://posteezy.com/what-do-when-desktop-ai-assistant-stops-responding)
 - ProductWatch: [https://productwatch.io/products/grok-bot](https://productwatch.io/products/grok-bot)
 - rehost.page: [https://lazily-bentley-148.rehost.page/](https://lazily-bentley-148.rehost.page/)
-- sharemyclaudemd.com: [https://sharemyclaudemd.com/p/8M-9eqdKCV](https://sharemyclaudemd.com/p/8M-9eqdKCV)
 - SmartBizTools: [https://smartbiztools.io/ai-tools/grok-bot-download-guide/](https://smartbiztools.io/ai-tools/grok-bot-download-guide/)
 - straw.page: [https://grokbot-guide.straw.page/](https://grokbot-guide.straw.page/)
 - TAAFT: [https://theresanaiforthat.com/@grok-bot/](https://theresanaiforthat.com/@grok-bot/)
@@ -646,7 +637,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - posteezy.com: [https://posteezy.com/what-try-first-browser-mech-game-mechangelion](https://posteezy.com/what-try-first-browser-mech-game-mechangelion)
 - ProductWatch: [https://productwatch.io/products/mechangelion-1](https://productwatch.io/products/mechangelion-1)
 - pythonanywhere.com: [https://mechangelion.pythonanywhere.com/](https://mechangelion.pythonanywhere.com/)
-- sharemyclaudemd.com: [https://sharemyclaudemd.com/p/G7LkN9oURH](https://sharemyclaudemd.com/p/G7LkN9oURH)
 - Slides.com: [https://slides.com/mechangelion/play-mechangelion-in-the-browser](https://slides.com/mechangelion/play-mechangelion-in-the-browser)
 - straw.page: [https://mechangelion.straw.page/](https://mechangelion.straw.page/)
 - Telegraph: [https://telegra.ph/Play-Mechangelion-in-the-browser-10-17](https://telegra.ph/Play-Mechangelion-in-the-browser-10-17)
@@ -746,8 +736,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - rehost.page: [https://kindheartedly-buddy-726.rehost.page/](https://kindheartedly-buddy-726.rehost.page/)
 - rentry.co: [https://rentry.co/qsbar9rx](https://rentry.co/qsbar9rx)
 - sharehtml.org: [https://l59jc2q.sharehtml.org/](https://l59jc2q.sharehtml.org/)
-- sharemyclaudemd.com: [https://sharemyclaudemd.com/p/9czSnas4Bq](https://sharemyclaudemd.com/p/9czSnas4Bq)
-- sharemyclaudemd.com: [https://sharemyclaudemd.com/p/fpOqXRQexB](https://sharemyclaudemd.com/p/fpOqXRQexB)
 - straw.page: [https://monareel.straw.page/](https://monareel.straw.page/)
 - stub.page: [https://stub.page/campaign-stills-that-already-know-the-cut-hz92zp](https://stub.page/campaign-stills-that-already-know-the-cut-hz92zp)
 - sunt.uk: [https://drop.sunt.uk/p/kmplD6T](https://drop.sunt.uk/p/kmplD6T)
@@ -958,8 +946,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - satellite (remove-satellite): [https://text.is/comfyui-workflow-metadata-in-png](https://text.is/comfyui-workflow-metadata-in-png)
 - Scrapbox: [https://scrapbox.io/removeaimeta/Remove_AI_Meta:_how_to_use_(summary)](https://scrapbox.io/removeaimeta/Remove_AI_Meta:_how_to_use_(summary))
 - SEO Web Toolkits: [https://seowebtoolkits.com/directory/remove-ai-meta](https://seowebtoolkits.com/directory/remove-ai-meta)
-- sharemyclaudemd.com: [https://sharemyclaudemd.com/p/AbJp_KDMAZ](https://sharemyclaudemd.com/p/AbJp_KDMAZ)
-- sharemyclaudemd.com: [https://sharemyclaudemd.com/p/iejPoEAHka](https://sharemyclaudemd.com/p/iejPoEAHka)
 - Slides.com: [https://slides.com/removeaimeta/browser-metadata-cleaner-checklist-inspect-scrub-verify](https://slides.com/removeaimeta/browser-metadata-cleaner-checklist-inspect-scrub-verify)
 - Slides.com: [https://slides.com/removeaimeta/linkedin-cr-panel-the-five-fields-and-the-next-upload](https://slides.com/removeaimeta/linkedin-cr-panel-the-five-fields-and-the-next-upload)
 - Slides.com: [https://slides.com/ramshutter/camera-shutter-count](https://slides.com/ramshutter/camera-shutter-count)
