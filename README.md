@@ -1,6 +1,6 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-16 · 1084 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-17 · 1078 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
@@ -170,9 +170,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - studio.site: [https://cancer-sign-notes.studio.site/](https://cancer-sign-notes.studio.site/)
 - studio.site: [https://zodiac-compat-notes.studio.site/](https://zodiac-compat-notes.studio.site/)
 - Substack: [https://astralhoro.substack.com/p/astrology-as-a-calendar-not-a-personality](https://astralhoro.substack.com/p/astrology-as-a-calendar-not-a-personality)
-- surge.sh: [https://rising-moon-notes.surge.sh/](https://rising-moon-notes.surge.sh/)
-- surge.sh: [https://astralhoro-libra-notes.surge.sh/](https://astralhoro-libra-notes.surge.sh/)
-- surge.sh: [https://venus-sign-notes.surge.sh/](https://venus-sign-notes.surge.sh/)
 - swurl.xyz: [https://paste.swurl.xyz/f29148da10d7f6b1/index.html](https://paste.swurl.xyz/f29148da10d7f6b1/index.html)
 - systeme.io: [https://c505-hello.systeme.io/moon-notes/when-birth-time-is-missing-moon](https://c505-hello.systeme.io/moon-notes/when-birth-time-is-missing-moon)
 - systeme.io: [https://c505-hello.systeme.io/moon-notes/venus-by-element-values](https://c505-hello.systeme.io/moon-notes/venus-by-element-values)
@@ -434,7 +431,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Straw.page: [https://easyfaceai-tryon.straw.page/](https://easyfaceai-tryon.straw.page/)
 - studio.site: [https://orchid648864.studio.site/](https://orchid648864.studio.site/)
 - Substack: [https://easyfaceai.substack.com/p/how-to-preview-a-hairstyle-on-your](https://easyfaceai.substack.com/p/how-to-preview-a-hairstyle-on-your)
-- surge.sh: [https://easyface-hairstyle-guide.surge.sh/](https://easyface-hairstyle-guide.surge.sh/)
 - TAAFT: [https://theresanaiforthat.com/@easyface-ai/](https://theresanaiforthat.com/@easyface-ai/)
 - Telegraph: [https://telegra.ph/How-to-Choose-a-Hairstyle-for-Your-Face-Shape-A-Practical-5-Step-Guide-10-17](https://telegra.ph/How-to-Choose-a-Hairstyle-for-Your-Face-Shape-A-Practical-5-Step-Guide-10-17)
 - Telegraph: [https://telegra.ph/How-to-Choose-a-Hairstyle-for-Your-Face-Shape-10-20](https://telegra.ph/How-to-Choose-a-Hairstyle-for-Your-Face-Shape-10-20)
@@ -461,6 +457,7 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - AIMarketly: [https://www.aimarketly.com/tool/gaivsiq](https://www.aimarketly.com/tool/gaivsiq)
 - AIToolsRecap: [https://aitoolsrecap.com/Product/gaivsiq-free-online-iq-test](https://aitoolsrecap.com/Product/gaivsiq-free-online-iq-test)
 - aiunicorn.lol: [https://aiunicorn.lol/tool/gaivsiq/](https://aiunicorn.lol/tool/gaivsiq/)
+- anew.page: [https://anew.page/G4cFAIzUWC042xGSzG7ZWtWmfPFaTKhXwhEkKzZDRFm5nJA4hNPM7l2oGVQpVT1vmUteGGTA9RKk11p9PjWrgSwwyGUVPrqJX_Bjgimc04-HMhEGdurKenac6d7nRoayH7vHov0GEC4YQPjeqIZ_FBob58-i4EI6Pew674Ublo6NYYRKCCn94wawqoMAHK003A7t-I1eit9E-UePX8hzXUHtvdjVrV4ON6IP6reamAnWhycSh47Dw4pIT2rvxzghcsXyEzpvsF77fP2bSOme1Nb30TR5JSmJF5bAWHrIYKqI,bmIZ7aq9qzOIeKwktY_T8Kp32mwQcDyVb0WRUOzEnNMYdV-7wkyydYFztqyBJWtV4UB1XmOFW5hudSbPYsyJZAzHAEqw4j2SCA1wUfCy2j5sXTTQdXe6tFk6uL2GwkzVZMnlaQQrG-51vE0dl2iDg4huZoKSyl6tQA7N1oCNz5Utt32jrWOMQpJu3f_Q3thnsbpe3qMii4HWm63ro1jM3qDgLehT1ndK148qYe_K0WRwmjJMSnbZbr9b1G1tgPU-Q4xmAZZmMTymAElLFZCO8WuNIweM2ESE8ln07JTaHwUg,0bqmIzbxz5wTFZtA2RK0HBhFmTteFQyaHQFVgV4JNYS-PA8RnFEwKfu18iH0yZGfn22lxHllthKUA7kkz6BRK4RifI16AcSM9VEhB7MSRKk-FJA](https://anew.page/G4cFAIzUWC042xGSzG7ZWtWmfPFaTKhXwhEkKzZDRFm5nJA4hNPM7l2oGVQpVT1vmUteGGTA9RKk11p9PjWrgSwwyGUVPrqJX_Bjgimc04-HMhEGdurKenac6d7nRoayH7vHov0GEC4YQPjeqIZ_FBob58-i4EI6Pew674Ublo6NYYRKCCn94wawqoMAHK003A7t-I1eit9E-UePX8hzXUHtvdjVrV4ON6IP6reamAnWhycSh47Dw4pIT2rvxzghcsXyEzpvsF77fP2bSOme1Nb30TR5JSmJF5bAWHrIYKqI,bmIZ7aq9qzOIeKwktY_T8Kp32mwQcDyVb0WRUOzEnNMYdV-7wkyydYFztqyBJWtV4UB1XmOFW5hudSbPYsyJZAzHAEqw4j2SCA1wUfCy2j5sXTTQdXe6tFk6uL2GwkzVZMnlaQQrG-51vE0dl2iDg4huZoKSyl6tQA7N1oCNz5Utt32jrWOMQpJu3f_Q3thnsbpe3qMii4HWm63ro1jM3qDgLehT1ndK148qYe_K0WRwmjJMSnbZbr9b1G1tgPU-Q4xmAZZmMTymAElLFZCO8WuNIweM2ESE8ln07JTaHwUg,0bqmIzbxz5wTFZtA2RK0HBhFmTteFQyaHQFVgV4JNYS-PA8RnFEwKfu18iH0yZGfn22lxHllthKUA7kkz6BRK4RifI16AcSM9VEhB7MSRKk-FJA)
 - archive.org: [https://archive.org/details/gaivsiq-academic-note-1111](https://archive.org/details/gaivsiq-academic-note-1111)
 - assoli.site: [https://x3m65dbepok9.pastehtml.assoli.site](https://x3m65dbepok9.pastehtml.assoli.site)
 - B2SHARE: [https://doi.org/10.23728/b2share.tsmqk-4an64](https://doi.org/10.23728/b2share.tsmqk-4an64)
@@ -517,7 +514,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - PlastikMuhur: [https://plastikmuhur.xyz/sites/gaivsiq.com](https://plastikmuhur.xyz/sites/gaivsiq.com)
 - posteezy.com: [https://posteezy.com/if-general-ability-index-sits-above-full-scale-iq](https://posteezy.com/if-general-ability-index-sits-above-full-scale-iq)
 - ProductWatch: [https://productwatch.io/products/gaivsiq-1](https://productwatch.io/products/gaivsiq-1)
-- pythonanywhere.com: [https://wiscparentnotes.pythonanywhere.com/](https://wiscparentnotes.pythonanywhere.com/)
 - SaaSHub: [https://www.saashub.com/gaivsiq](https://www.saashub.com/gaivsiq)
 - SaaSHub: [https://www.saashub.com/gaivsiq-alternatives](https://www.saashub.com/gaivsiq-alternatives)
 - seobackdirectory.com: [https://www.seobackdirectory.com/detail/gaivsiq116281](https://www.seobackdirectory.com/detail/gaivsiq116281)
@@ -636,7 +632,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - plastikmuhur.xyz: [https://plastikmuhur.xyz/sites/www.mechangelion.com](https://plastikmuhur.xyz/sites/www.mechangelion.com)
 - posteezy.com: [https://posteezy.com/what-try-first-browser-mech-game-mechangelion](https://posteezy.com/what-try-first-browser-mech-game-mechangelion)
 - ProductWatch: [https://productwatch.io/products/mechangelion-1](https://productwatch.io/products/mechangelion-1)
-- pythonanywhere.com: [https://mechangelion.pythonanywhere.com/](https://mechangelion.pythonanywhere.com/)
 - Slides.com: [https://slides.com/mechangelion/play-mechangelion-in-the-browser](https://slides.com/mechangelion/play-mechangelion-in-the-browser)
 - straw.page: [https://mechangelion.straw.page/](https://mechangelion.straw.page/)
 - Telegraph: [https://telegra.ph/Play-Mechangelion-in-the-browser-10-17](https://telegra.ph/Play-Mechangelion-in-the-browser-10-17)
@@ -798,6 +793,7 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - plastikmuhur.xyz: [https://plastikmuhur.xyz/sites/reelsongfinder.com](https://plastikmuhur.xyz/sites/reelsongfinder.com)
 - productwatch.io: [https://productwatch.io/products/reel-song-finder](https://productwatch.io/products/reel-song-finder)
 - Rentry: [https://rentry.co/webrn9yp](https://rentry.co/webrn9yp)
+- SaaSHub: [https://www.saashub.com/reel-song-finder](https://www.saashub.com/reel-song-finder)
 - seolisting.io: [https://seolisting.io/listings/reelsongfinder](https://seolisting.io/listings/reelsongfinder)
 - showmysites.com: [https://www.showmysites.com/astralhoro/reelsongfinder/](https://www.showmysites.com/astralhoro/reelsongfinder/)
 - Startups Lab: [https://startupslab.site/product/reel-song-finder](https://startupslab.site/product/reel-song-finder)
@@ -825,6 +821,7 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - aitoolsrecap.com: [https://aitoolsrecap.com/product/remove-ai-meta](https://aitoolsrecap.com/product/remove-ai-meta)
 - aiunicorn.lol: [https://aiunicorn.lol/tool/remove-ai-meta/](https://aiunicorn.lol/tool/remove-ai-meta/)
 - Ameblo: [https://ameblo.jp/removeaimeta/entry-12982370594.html](https://ameblo.jp/removeaimeta/entry-12982370594.html)
+- anew.page: [https://anew.page/HwUDYMT_nFPZd9NlPSCygV_ckhRo6iZoGpj9NzeNiV00p0A-FmBADborH9cgLIHE4X-CmBwTIGkbdxJiiNkOBLHxRNFONCGFSfWDqbjAuVbss4Gb8nhoxrMdCkVC10Um6Q_9OUksguvMnAIAWpD8SNivBFMyzDRxwCkb2DKF_pvKQhFKrSQBvBS-p6v4ErrA9bwJRuVFXKusdNIOKY_gq2FFQiV4L1CcSbIPDGp1dsyha6SFPHVDlYZEBcZ80kJRKww1KBpTl4S-V9dmsDc-7FIJMLOiD10yONtEuU9ihun6,LnTJyOAwoee0VLCKYJFWYDDcWOU2PN0ZQ-XRrIxWUjNT5KTXsRSuudkTEh7JuQziiqdXZT5iqJgSBKd6sKwKzjIp96pHwy48ixl7bOZOy8aXkI7Gkhe3fC5LbLnxtkuzoWIwNlkkKl07acEuAg](https://anew.page/HwUDYMT_nFPZd9NlPSCygV_ckhRo6iZoGpj9NzeNiV00p0A-FmBADborH9cgLIHE4X-CmBwTIGkbdxJiiNkOBLHxRNFONCGFSfWDqbjAuVbss4Gb8nhoxrMdCkVC10Um6Q_9OUksguvMnAIAWpD8SNivBFMyzDRxwCkb2DKF_pvKQhFKrSQBvBS-p6v4ErrA9bwJRuVFXKusdNIOKY_gq2FFQiV4L1CcSbIPDGp1dsyha6SFPHVDlYZEBcZ80kJRKww1KBpTl4S-V9dmsDc-7FIJMLOiD10yONtEuU9ihun6,LnTJyOAwoee0VLCKYJFWYDDcWOU2PN0ZQ-XRrIxWUjNT5KTXsRSuudkTEh7JuQziiqdXZT5iqJgSBKd6sKwKzjIp96pHwy48ixl7bOZOy8aXkI7Gkhe3fC5LbLnxtkuzoWIwNlkkKl07acEuAg)
 - appboard.pro: [https://appboard.pro/product/remove-ai-meta/](https://appboard.pro/product/remove-ai-meta/)
 - appfinder.tech: [https://appfinder.tech/apps/remove-ai-meta](https://appfinder.tech/apps/remove-ai-meta)
 - assoli.site: [https://ya9uqyrozia2.pastehtml.assoli.site/](https://ya9uqyrozia2.pastehtml.assoli.site/)
@@ -938,7 +935,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - PlastikMuhur: [https://plastikmuhur.xyz/sites/removeaimeta.com](https://plastikmuhur.xyz/sites/removeaimeta.com)
 - Posteezy: [https://posteezy.com/browser-metadata-remover-strip-exifc2pa-client-side](https://posteezy.com/browser-metadata-remover-strip-exifc2pa-client-side)
 - productwatch.io: [https://productwatch.io/products/remove-ai-meta](https://productwatch.io/products/remove-ai-meta)
-- pythonanywhere.com: [https://removeaimeta.pythonanywhere.com/](https://removeaimeta.pythonanywhere.com/)
 - Qiita: [https://qiita.com/removeaimeta/items/10662f9c4a9edb2c7129](https://qiita.com/removeaimeta/items/10662f9c4a9edb2c7129)
 - removeaimeta.hashnode.dev: [https://removeaimeta.hashnode.dev/does-a-screenshot-remove-c2pa-data-from-a-chatgpt-image](https://removeaimeta.hashnode.dev/does-a-screenshot-remove-c2pa-data-from-a-chatgpt-image)
 - removeaimeta.hashnode.dev: [https://removeaimeta.hashnode.dev/stable-diffusion-and-comfyui-pngs-carry-your-prompt-how-to-see-what-s-inside](https://removeaimeta.hashnode.dev/stable-diffusion-and-comfyui-pngs-carry-your-prompt-how-to-see-what-s-inside)
@@ -953,8 +949,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - startupslab.site: [https://startupslab.site/product/remove-ai-meta](https://startupslab.site/product/remove-ai-meta)
 - straw.page: [https://removeaimeta.straw.page/](https://removeaimeta.straw.page/)
 - submitandrank.com: [https://submitandrank.com/tools/remove-ai-meta](https://submitandrank.com/tools/remove-ai-meta)
-- surge.sh: [https://photo-metadata-field-guide.surge.sh/](https://photo-metadata-field-guide.surge.sh/)
-- surge.sh: [https://is-this-image-ai-metadata.surge.sh/](https://is-this-image-ai-metadata.surge.sh/)
 - systeme.io: [https://8935-hello.systeme.io/removeaimeta/check-photo-metadata-before-uploading](https://8935-hello.systeme.io/removeaimeta/check-photo-metadata-before-uploading)
 - telegra.ph: [https://telegra.ph/Checking-camera-shutter-count-from-EXIF-before-you-buy-a-used-body-10-14](https://telegra.ph/Checking-camera-shutter-count-from-EXIF-before-you-buy-a-used-body-10-14)
 - telegra.ph: [https://telegra.ph/Gemini-and-Imagen-images-whats-in-the-downloaded-file-and-what-isnt-10-02](https://telegra.ph/Gemini-and-Imagen-images-whats-in-the-downloaded-file-and-what-isnt-10-02)
