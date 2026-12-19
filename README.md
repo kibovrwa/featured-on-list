@@ -1,12 +1,13 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-17 · 1078 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-19 · 1082 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
 ## 100daysatsea.com
 
 - alivelinks.org: [https://alivelinks.org/100-Days-at-Sea-Codes_592531.html](https://alivelinks.org/100-Days-at-Sea-Codes_592531.html)
+- ad-links.org: [https://ad-links.org/100-Days-at-Sea-Codes_393268.html](https://ad-links.org/100-Days-at-Sea-Codes_393268.html)
 - bedirectory.com: [https://bedirectory.com/100-Days-at-Sea-Codes_472757.html](https://bedirectory.com/100-Days-at-Sea-Codes_472757.html)
 - Blogger: [https://practicalwebtoolsnotes.blogspot.com/2026/10/how-to-check-and-redeem-100-days-at-sea.html](https://practicalwebtoolsnotes.blogspot.com/2026/10/how-to-check-and-redeem-100-days-at-sea.html)
 - Blogger: [https://practicalwebtoolsnotes.blogspot.com/2026/10/the-early-build-order-that-stops-most.html](https://practicalwebtoolsnotes.blogspot.com/2026/10/the-early-build-order-that-stops-most.html)
@@ -21,9 +22,11 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - jayde.com: [https://www.jayde.com/profiles/01895856](https://www.jayde.com/profiles/01895856)
 - Joinly: [https://www.joinly.xyz/startups/www-100daysatsea-com](https://www.joinly.xyz/startups/www-100daysatsea-com)
 - justlink.org: [https://justlink.org/details.php?id=439763](https://justlink.org/details.php?id=439763)
+- jet-links.com: [https://jet-links.com/100-Days-at-Sea-Codes_418588.html](https://jet-links.com/100-Days-at-Sea-Codes_418588.html)
 - LaunchFree: [https://launchfree.io/listings/100-days-at-sea-wiki.html](https://launchfree.io/listings/100-days-at-sea-wiki.html)
 - Launchtory: [https://launchtory.com/projects/100daysatsea](https://launchtory.com/projects/100daysatsea)
 - ldmstudio.com: [https://www.directory.ldmstudio.com/100-days-at-sea-wiki-744357.html](https://www.directory.ldmstudio.com/100-days-at-sea-wiki-744357.html)
+- link-boy.org: [https://link-boy.org/details.php?id=379249](https://link-boy.org/details.php?id=379249)
 - link-man.org: [https://link-man.org/100-Days-at-Sea-Codes_419586.html](https://link-man.org/100-Days-at-Sea-Codes_419586.html)
 - Lovable: [https://days-at-sea-codes.lovable.app/](https://days-at-sea-codes.lovable.app/)
 - magicly.bio: [https://magicly.bio/100daysatsea](https://magicly.bio/100daysatsea)
@@ -334,6 +337,7 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Google Sites: [https://sites.google.com/view/adventcalendarwithfriendsguide](https://sites.google.com/view/adventcalendarwithfriendsguide)
 - jayde.com: [https://www.jayde.com/profiles/01902147](https://www.jayde.com/profiles/01902147)
 - justlink.org: [https://justlink.org/details.php?id=442740](https://justlink.org/details.php?id=442740)
+- link-boy.org: [https://link-boy.org/details.php?id=381238](https://link-boy.org/details.php?id=381238)
 - link-man.org: [https://link-man.org/Advent-With-Friends-%E2%80%93-Shared-Online-Advent-Calendar_422284.html](https://link-man.org/Advent-With-Friends-%E2%80%93-Shared-Online-Advent-Calendar_422284.html)
 - magicly.bio: [https://magicly.bio/adventwithfriends](https://magicly.bio/adventwithfriends)
 - Pearltrees: [https://www.pearltrees.com/adventfriendsclub/item844257612](https://www.pearltrees.com/adventfriendsclub/item844257612)
