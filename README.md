@@ -1,6 +1,6 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-20 · 1082 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-21 · 1088 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
@@ -244,8 +244,14 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 ## bazibrief.com
 
 - deed.page: [https://bazi-hidden-stems-guide-q4m7.deed.page/](https://bazi-hidden-stems-guide-q4m7.deed.page/)
+- dev.to: [https://dev.to/usvirtualstaging/i-built-a-true-solar-time-bazi-tool-because-generic-ai-astrology-kept-getting-my-birth-hour-wrong-gd8](https://dev.to/usvirtualstaging/i-built-a-true-solar-time-bazi-tool-because-generic-ai-astrology-kept-getting-my-birth-hour-wrong-gd8)
+- dev.to: [https://dev.to/usvirtualstaging/why-llms-hallucinate-chinese-astrology-and-how-i-built-a-deterministic-mcp-server-to-fix-it-3bmp](https://dev.to/usvirtualstaging/why-llms-hallucinate-chinese-astrology-and-how-i-built-a-deterministic-mcp-server-to-fix-it-3bmp)
+- dev.to: [https://dev.to/usvirtualstaging/your-wristwatch-is-lying-to-your-birth-chart-and-why-you-dont-need-your-exact-minute-of-birth-1k5j](https://dev.to/usvirtualstaging/your-wristwatch-is-lying-to-your-birth-chart-and-why-you-dont-need-your-exact-minute-of-birth-1k5j)
 - GitHub Gist: [https://gist.github.com/kibovrwa/cce170a9621ff276e1b78d9a6c622bf0](https://gist.github.com/kibovrwa/cce170a9621ff276e1b78d9a6c622bf0)
 - GitHub Pages: [https://kibovrwa.github.io/bazi-true-solar-time/](https://kibovrwa.github.io/bazi-true-solar-time/)
+- Glama: [https://glama.ai/mcp/servers/bazibrief/bazi-brief-mcp](https://glama.ai/mcp/servers/bazibrief/bazi-brief-mcp)
+- Hashnode: [https://nanobanana3.hashnode.dev/i-built-an-anti-mystical-astrology-app-warm-editorial-print-aesthetics-zero-subscriptions](https://nanobanana3.hashnode.dev/i-built-an-anti-mystical-astrology-app-warm-editorial-print-aesthetics-zero-subscriptions)
+- Hashnode: [https://nanobanana3.hashnode.dev/why-llms-hallucinate-chinese-astrology-and-how-i-built-a-deterministic-mcp-server-to-fix-it](https://nanobanana3.hashnode.dev/why-llms-hallucinate-chinese-astrology-and-how-i-built-a-deterministic-mcp-server-to-fix-it)
 - ht-ml.app: [https://c75622e3.ht-ml.app/](https://c75622e3.ht-ml.app/)
 - htmlcast.com: [https://htmlcast.com/p/bazi-daylight-saving-and-the-hour-pillar](https://htmlcast.com/p/bazi-daylight-saving-and-the-hour-pillar)
 - markdrop.in: [https://markdrop.in/bazi-glossary-twenty-terms](https://markdrop.in/bazi-glossary-twenty-terms)
