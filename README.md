@@ -1,6 +1,6 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-21 · 1088 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-22 · 1096 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
@@ -243,22 +243,30 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 
 ## bazibrief.com
 
+- cnblogs: [https://www.cnblogs.com/chuanhai/p/24033427](https://www.cnblogs.com/chuanhai/p/24033427)
 - deed.page: [https://bazi-hidden-stems-guide-q4m7.deed.page/](https://bazi-hidden-stems-guide-q4m7.deed.page/)
 - dev.to: [https://dev.to/usvirtualstaging/i-built-a-true-solar-time-bazi-tool-because-generic-ai-astrology-kept-getting-my-birth-hour-wrong-gd8](https://dev.to/usvirtualstaging/i-built-a-true-solar-time-bazi-tool-because-generic-ai-astrology-kept-getting-my-birth-hour-wrong-gd8)
 - dev.to: [https://dev.to/usvirtualstaging/why-llms-hallucinate-chinese-astrology-and-how-i-built-a-deterministic-mcp-server-to-fix-it-3bmp](https://dev.to/usvirtualstaging/why-llms-hallucinate-chinese-astrology-and-how-i-built-a-deterministic-mcp-server-to-fix-it-3bmp)
 - dev.to: [https://dev.to/usvirtualstaging/your-wristwatch-is-lying-to-your-birth-chart-and-why-you-dont-need-your-exact-minute-of-birth-1k5j](https://dev.to/usvirtualstaging/your-wristwatch-is-lying-to-your-birth-chart-and-why-you-dont-need-your-exact-minute-of-birth-1k5j)
+- GitHub: [https://github.com/bazibrief/bazi-brief-mcp](https://github.com/bazibrief/bazi-brief-mcp)
+- GitHub: [https://github.com/kibovrwa/bazi-true-solar-time](https://github.com/kibovrwa/bazi-true-solar-time)
 - GitHub Gist: [https://gist.github.com/kibovrwa/cce170a9621ff276e1b78d9a6c622bf0](https://gist.github.com/kibovrwa/cce170a9621ff276e1b78d9a6c622bf0)
 - GitHub Pages: [https://kibovrwa.github.io/bazi-true-solar-time/](https://kibovrwa.github.io/bazi-true-solar-time/)
 - Glama: [https://glama.ai/mcp/servers/bazibrief/bazi-brief-mcp](https://glama.ai/mcp/servers/bazibrief/bazi-brief-mcp)
+- graph.org: [https://graph.org/When-does-the-2027-Fire-Goat-year-begin-Li-Chun-vs-Lunar-New-Year-12-21](https://graph.org/When-does-the-2027-Fire-Goat-year-begin-Li-Chun-vs-Lunar-New-Year-12-21)
 - Hashnode: [https://nanobanana3.hashnode.dev/i-built-an-anti-mystical-astrology-app-warm-editorial-print-aesthetics-zero-subscriptions](https://nanobanana3.hashnode.dev/i-built-an-anti-mystical-astrology-app-warm-editorial-print-aesthetics-zero-subscriptions)
 - Hashnode: [https://nanobanana3.hashnode.dev/why-llms-hallucinate-chinese-astrology-and-how-i-built-a-deterministic-mcp-server-to-fix-it](https://nanobanana3.hashnode.dev/why-llms-hallucinate-chinese-astrology-and-how-i-built-a-deterministic-mcp-server-to-fix-it)
 - ht-ml.app: [https://c75622e3.ht-ml.app/](https://c75622e3.ht-ml.app/)
 - htmlcast.com: [https://htmlcast.com/p/bazi-daylight-saving-and-the-hour-pillar](https://htmlcast.com/p/bazi-daylight-saving-and-the-hour-pillar)
 - markdrop.in: [https://markdrop.in/bazi-glossary-twenty-terms](https://markdrop.in/bazi-glossary-twenty-terms)
 - memos.page: [https://memos.page/0a75c1c3-2614-453e-b843-e14a07f98f1b](https://memos.page/0a75c1c3-2614-453e-b843-e14a07f98f1b)
+- pages.dev: [https://bazi-true-solar-time-visual-guide.pages.dev/](https://bazi-true-solar-time-visual-guide.pages.dev/)
 - pastehtml.assoli.site: [https://y78j74t15pt1.pastehtml.assoli.site/](https://y78j74t15pt1.pastehtml.assoli.site/)
+- rentry.co: [https://rentry.co/bazi-true-solar-time-pillars](https://rentry.co/bazi-true-solar-time-pillars)
+- SmartBizTools: [https://smartbiztools.io/ai-tools/bazi-brief/](https://smartbiztools.io/ai-tools/bazi-brief/)
 - Telegraph: [https://telegra.ph/Why-your-birth-time-has-to-be-corrected-to-true-solar-time-before-reading-a-BaZi-chart-12-14](https://telegra.ph/Why-your-birth-time-has-to-be-corrected-to-true-solar-time-before-reading-a-BaZi-chart-12-14)
 - text.is: [https://text.is/bazi-li-chun-and-23-00-day-change](https://text.is/bazi-li-chun-and-23-00-day-change)
+- tinytools.tools: [https://tinytools.tools/t/bazi-brief-4f84f0ce](https://tinytools.tools/t/bazi-brief-4f84f0ce)
 - tot.page: [https://tot.page/LBb9BLcymKqHkDD0frV1Ag](https://tot.page/LBb9BLcymKqHkDD0frV1Ag)
 
 ## bibproof
