@@ -1,6 +1,6 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-24 · 1099 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-25 · 1100 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
@@ -265,6 +265,7 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - pages.dev: [https://bazi-true-solar-time-visual-guide.pages.dev/](https://bazi-true-solar-time-visual-guide.pages.dev/)
 - pastehtml.assoli.site: [https://y78j74t15pt1.pastehtml.assoli.site/](https://y78j74t15pt1.pastehtml.assoli.site/)
 - rentry.co: [https://rentry.co/bazi-true-solar-time-pillars](https://rentry.co/bazi-true-solar-time-pillars)
+- SaaSHub: [https://www.saashub.com/bazi-brief](https://www.saashub.com/bazi-brief)
 - SmartBizTools: [https://smartbiztools.io/ai-tools/bazi-brief/](https://smartbiztools.io/ai-tools/bazi-brief/)
 - Telegraph: [https://telegra.ph/Why-your-birth-time-has-to-be-corrected-to-true-solar-time-before-reading-a-BaZi-chart-12-14](https://telegra.ph/Why-your-birth-time-has-to-be-corrected-to-true-solar-time-before-reading-a-BaZi-chart-12-14)
 - text.is: [https://text.is/bazi-li-chun-and-23-00-day-change](https://text.is/bazi-li-chun-and-23-00-day-change)
