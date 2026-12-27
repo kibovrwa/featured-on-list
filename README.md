@@ -1,6 +1,6 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-26 · 1100 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-27 · 1099 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
@@ -373,7 +373,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - carm.cc: [https://paste.carm.cc/irJkmA.html](https://paste.carm.cc/irJkmA.html)
 - cordium.best: [https://cordium.best/ndpk091qfuqv](https://cordium.best/ndpk091qfuqv)
 - deed.page: [https://heic-wo-jpg-he-henkan-k3n8.deed.page/](https://heic-wo-jpg-he-henkan-k3n8.deed.page/)
-- fly.dev: [https://basedbin.fly.dev/ZdMkyg.html](https://basedbin.fly.dev/ZdMkyg.html)
 - github.io: [https://kibovrwa.github.io/heic-to-jpg-browser-notes/](https://kibovrwa.github.io/heic-to-jpg-browser-notes/)
 - ht-ml.app: [https://9ad9a455.ht-ml.app/](https://9ad9a455.ht-ml.app/)
 - htmlcast.com: [https://htmlcast.com/p/webp-wo-shiryo-ni](https://htmlcast.com/p/webp-wo-shiryo-ni)
