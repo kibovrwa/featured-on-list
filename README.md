@@ -1,6 +1,6 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-28 · 1099 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-29 · 1103 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
@@ -908,6 +908,7 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Google Sites: [https://sites.google.com/view/remove-ai-meta](https://sites.google.com/view/remove-ai-meta)
 - Google Translate: [https://removeaimeta-com.translate.goog/remove-ai-info?_x_tr_sl=auto&_x_tr_tl=ko&_x_tr_hl=en&_x_tr_pto=wapp](https://removeaimeta-com.translate.goog/remove-ai-info?_x_tr_sl=auto&_x_tr_tl=ko&_x_tr_hl=en&_x_tr_pto=wapp)
 - Hackaday.io: [https://hackaday.io/removeaimeta](https://hackaday.io/removeaimeta)
+- Hashnode: [https://removeaimeta.hashnode.dev/i-shipped-a-small-chrome-extension-and-got-rejected-for-keyword-spam-here-s-what-i-changed](https://removeaimeta.hashnode.dev/i-shipped-a-small-chrome-extension-and-got-rejected-for-keyword-spam-here-s-what-i-changed)
 - Hashnode article: [https://removeaimeta.hashnode.dev/inspecting-and-removing-c2pa-and-iptc-metadata-from-images](https://removeaimeta.hashnode.dev/inspecting-and-removing-c2pa-and-iptc-metadata-from-images)
 - ht-ml.app: [https://16aaab55.ht-ml.app/](https://16aaab55.ht-ml.app/)
 - html.cafe: [https://html.cafe/x88bf19ad](https://html.cafe/x88bf19ad)
@@ -959,6 +960,7 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Qiita: [https://qiita.com/removeaimeta/items/10662f9c4a9edb2c7129](https://qiita.com/removeaimeta/items/10662f9c4a9edb2c7129)
 - removeaimeta.hashnode.dev: [https://removeaimeta.hashnode.dev/does-a-screenshot-remove-c2pa-data-from-a-chatgpt-image](https://removeaimeta.hashnode.dev/does-a-screenshot-remove-c2pa-data-from-a-chatgpt-image)
 - removeaimeta.hashnode.dev: [https://removeaimeta.hashnode.dev/stable-diffusion-and-comfyui-pngs-carry-your-prompt-how-to-see-what-s-inside](https://removeaimeta.hashnode.dev/stable-diffusion-and-comfyui-pngs-carry-your-prompt-how-to-see-what-s-inside)
+- Rentry: [https://rentry.co/removeaimeta-exiftool-vs-browser](https://rentry.co/removeaimeta-exiftool-vs-browser)
 - rentry.co: [https://rentry.co/removeaimeta-remove-exif](https://rentry.co/removeaimeta-remove-exif)
 - satellite (remove-satellite): [https://text.is/comfyui-workflow-metadata-in-png](https://text.is/comfyui-workflow-metadata-in-png)
 - Scrapbox: [https://scrapbox.io/removeaimeta/Remove_AI_Meta:_how_to_use_(summary)](https://scrapbox.io/removeaimeta/Remove_AI_Meta:_how_to_use_(summary))
@@ -992,6 +994,8 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Telegraph: [https://telegra.ph/How-GPS-EXIF-in-a-photo-can-leak-where-it-was-taken-10-18](https://telegra.ph/How-GPS-EXIF-in-a-photo-can-leak-where-it-was-taken-10-18)
 - Telegraph: [https://telegra.ph/How-to-Strip-EXIF-from-a-Whole-Folder-in-the-Browser-10-18](https://telegra.ph/How-to-Strip-EXIF-from-a-Whole-Folder-in-the-Browser-10-18)
 - Telegraph: [https://telegra.ph/How-to-Clean-AI-Metadata-from-an-Image-10-18](https://telegra.ph/How-to-Clean-AI-Metadata-from-an-Image-10-18)
+- Telegraph: [https://telegra.ph/Why-Your-AI-Art-Gets-an-AI-Info-Label-and-What-Removing-Metadata-Really-Changes-12-29](https://telegra.ph/Why-Your-AI-Art-Gets-an-AI-Info-Label-and-What-Removing-Metadata-Really-Changes-12-29)
+- Telegraph: [https://telegra.ph/How-to-Check-If-a-Photo-Still-Has-GPS-Location-Before-You-Post-It-12-29](https://telegra.ph/How-to-Check-If-a-Photo-Still-Has-GPS-Location-Before-You-Post-It-12-29)
 - Telegraph article: [https://telegra.ph/A-two-minute-check-before-you-post-an-image-on-LinkedIn-will-it-show-the-CR-icon-10-04](https://telegra.ph/A-two-minute-check-before-you-post-an-image-on-LinkedIn-will-it-show-the-CR-icon-10-04)
 - Telegraph article: [https://telegra.ph/An-Etsy-sellers-Friday-clearing-AI-tags-and-GPS-before-listing-photos-10-06](https://telegra.ph/An-Etsy-sellers-Friday-clearing-AI-tags-and-GPS-before-listing-photos-10-06)
 - Telegraph article: [https://telegra.ph/Troubleshooting-Remove-AI-Meta-real-error-messages-and-what-to-do-10-06](https://telegra.ph/Troubleshooting-Remove-AI-Meta-real-error-messages-and-what-to-do-10-06)
@@ -1057,7 +1061,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 
 - AI Social Tools: [https://aisocialtools.co/ai-directory/snapchat-memories-download](https://aisocialtools.co/ai-directory/snapchat-memories-download)
 - aigclist.com: [https://aigclist.com/item/snapchat-memories-download](https://aigclist.com/item/snapchat-memories-download)
-- aitooler: [https://aitooler.com/snapchatmemoriesdownload-com-57049/](https://aitooler.com/snapchatmemoriesdownload-com-57049/)
 - dev.to: [https://dev.to/dylan_yu_7ffff00b5355942d/january-2027-archives-snapchat-memories-it-does-not-delete-them-53g1](https://dev.to/dylan_yu_7ffff00b5355942d/january-2027-archives-snapchat-memories-it-does-not-delete-them-53g1)
 - dev.to: [https://dev.to/dylan_yu_7ffff00b5355942d/why-exported-snapchat-memories-lose-their-dates-and-how-to-fix-the-exif-ac4](https://dev.to/dylan_yu_7ffff00b5355942d/why-exported-snapchat-memories-lose-their-dates-and-how-to-fix-the-exif-ac4)
 - dev.to: [https://dev.to/removeaimeta/how-to-download-snapchat-memories-without-losing-photo-quality-38j](https://dev.to/removeaimeta/how-to-download-snapchat-memories-without-losing-photo-quality-38j)
@@ -1098,6 +1101,7 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Telegraph: [https://telegra.ph/Your-Snap-was-exported-is-the-camera-roll-button-not-My-Data-10-12](https://telegra.ph/Your-Snap-was-exported-is-the-camera-roll-button-not-My-Data-10-12)
 - Telegraph: [https://telegra.ph/restore-reportcsv-which-date-source-Photos-will-ignore-10-12](https://telegra.ph/restore-reportcsv-which-date-source-Photos-will-ignore-10-12)
 - Telegraph: [https://telegra.ph/Download-Snapchat-Memories-with-dates-intact-10-17](https://telegra.ph/Download-Snapchat-Memories-with-dates-intact-10-17)
+- TinyTools: [https://tinytools.tools/t/snapchat-memories-download-a1550515](https://tinytools.tools/t/snapchat-memories-download-a1550515)
 - Uneed: [https://www.uneed.best/tool/snapchat-memories-download](https://www.uneed.best/tool/snapchat-memories-download)
 - WebsiteLaunches: [https://websitelaunches.com/site/snapchatmemoriesdownload.com](https://websitelaunches.com/site/snapchatmemoriesdownload.com)
 
