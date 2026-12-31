@@ -1,6 +1,6 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-30 · 1103 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2026-12-31 · 1097 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
@@ -79,7 +79,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Blogger: [https://practicalwebtoolsnotes.blogspot.com/2026/10/how-to-read-your-birth-chart-without.html](https://practicalwebtoolsnotes.blogspot.com/2026/10/how-to-read-your-birth-chart-without.html)
 - BloggersMinds: [https://bloggersminds.com/apps/AstralHoroTransitTiming](https://bloggersminds.com/apps/AstralHoroTransitTiming)
 - BuildVoyage: [https://buildvoyage.com/products/astralhoro](https://buildvoyage.com/products/astralhoro)
-- carm.cc: [https://paste.carm.cc/FlCb7L.html](https://paste.carm.cc/FlCb7L.html)
 - Carrd: [https://astralrisingnotes.carrd.co](https://astralrisingnotes.carrd.co)
 - codeberg.page: [https://astralnotes.codeberg.page/](https://astralnotes.codeberg.page/)
 - codeberg.page: [https://astralnotes.codeberg.page/yesno-tarot-notes/](https://astralnotes.codeberg.page/yesno-tarot-notes/)
@@ -206,7 +205,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 
 ## backlinkrush
 
-- carm.cc: [https://paste.carm.cc/sUHbTz](https://paste.carm.cc/sUHbTz)
 - Cloudflare Pages (satellite): [https://vet-guest-post-sites-dr.pages.dev/](https://vet-guest-post-sites-dr.pages.dev/)
 - Cloudflare Pages (satellite): [https://dr-da-authority-score-compared.pages.dev/](https://dr-da-authority-score-compared.pages.dev/)
 - Cloudflare Pages (satellite): [https://why-did-my-dr-drop.pages.dev/](https://why-did-my-dr-drop.pages.dev/)
@@ -370,7 +368,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 
 - aired.sh: [https://aired.sh/p/9827ObzjUp](https://aired.sh/p/9827ObzjUp)
 - assoli.site: [https://prn5qbo0z9fd.pastehtml.assoli.site/](https://prn5qbo0z9fd.pastehtml.assoli.site/)
-- carm.cc: [https://paste.carm.cc/irJkmA.html](https://paste.carm.cc/irJkmA.html)
 - cordium.best: [https://cordium.best/ndpk091qfuqv](https://cordium.best/ndpk091qfuqv)
 - deed.page: [https://heic-wo-jpg-he-henkan-k3n8.deed.page/](https://heic-wo-jpg-he-henkan-k3n8.deed.page/)
 - github.io: [https://kibovrwa.github.io/heic-to-jpg-browser-notes/](https://kibovrwa.github.io/heic-to-jpg-browser-notes/)
@@ -472,7 +469,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 
 ## gaivsiq.com
 
-- AI BirdView: [https://aibirdview.com/tools/gaivsiq](https://aibirdview.com/tools/gaivsiq)
 - AI Social Tools: [https://aisocialtools.co/ai-directory/gaivsiq-gai-vs-full-scale-iq-laboratory](https://aisocialtools.co/ai-directory/gaivsiq-gai-vs-full-scale-iq-laboratory)
 - aimaper.com: [https://aimaper.com/tool/gaivsiq/](https://aimaper.com/tool/gaivsiq/)
 - AIMarketly: [https://www.aimarketly.com/tool/gaivsiq](https://www.aimarketly.com/tool/gaivsiq)
@@ -714,7 +710,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - assoli.site: [https://mpnwlsiz27ww.pastehtml.assoli.site/](https://mpnwlsiz27ww.pastehtml.assoli.site/)
 - Blogger: [https://practicalwebtoolsnotes.blogspot.com/2026/10/how-i-made-halloween-zombie-version-of.html](https://practicalwebtoolsnotes.blogspot.com/2026/10/how-i-made-halloween-zombie-version-of.html)
 - botbin.io: [https://botbin.io/n5e6cg/raw](https://botbin.io/n5e6cg/raw)
-- carm.cc: [https://paste.carm.cc/3Y0PyC](https://paste.carm.cc/3Y0PyC)
 - cordium.best: [https://cordium.best/477i66drj17e](https://cordium.best/477i66drj17e)
 - cordium.best: [https://cordium.best/joop2kf17fl1](https://cordium.best/joop2kf17fl1)
 - crueter.xyz: [https://paste.crueter.xyz/e17d44ca1cf69086/index.html](https://paste.crueter.xyz/e17d44ca1cf69086/index.html)
@@ -851,7 +846,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - bitbucket.io: [https://removeaimeta.bitbucket.io/](https://removeaimeta.bitbucket.io/)
 - Blogger: [https://practicalwebtoolsnotes.blogspot.com/2026/10/what-your-ai-images-quietly-say-about.html](https://practicalwebtoolsnotes.blogspot.com/2026/10/what-your-ai-images-quietly-say-about.html)
 - buildvoyage.com: [https://buildvoyage.com/products/remove-ai-meta](https://buildvoyage.com/products/remove-ai-meta)
-- carm.cc: [https://paste.carm.cc/SeFYVl.html](https://paste.carm.cc/SeFYVl.html)
 - carrd.co: [https://removeaimeta.carrd.co/](https://removeaimeta.carrd.co/)
 - Cloudflare Pages (satellite): [https://chatgpt-image-metadata-explained.pages.dev/](https://chatgpt-image-metadata-explained.pages.dev/)
 - Cloudflare Pages (satellite): [https://check-content-credentials-guide.pages.dev/](https://check-content-credentials-guide.pages.dev/)
