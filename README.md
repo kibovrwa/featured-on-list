@@ -1,6 +1,6 @@
 # Featured On — product listings & articles
 
-Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2027-01-01 · 1097 pages.
+Third-party pages — directories, launch listings, profiles and articles — that feature our small web tools. Grouped by tool. Updated 2027-01-02 · 1098 pages.
 
 Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/featured-on/)
 
@@ -1170,7 +1170,6 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - Lovable: [https://free-online-converters.lovable.app/](https://free-online-converters.lovable.app/)
 - magicly.bio: [https://magicly.bio/web-tools-list](https://magicly.bio/web-tools-list)
 - memos.page: [https://memos.page/3ca16a44-7ef2-413b-ae1b-41debb9910a7](https://memos.page/3ca16a44-7ef2-413b-ae1b-41debb9910a7)
-- NewName.ai: [https://newname.ai/products/web-tools-list](https://newname.ai/products/web-tools-list)
 - PeerPush: [https://peerpush.com/p/web-tools-list](https://peerpush.com/p/web-tools-list)
 - posteezy.com: [https://posteezy.com/how-i-pick-free-web-tool-without-getting-lost-long-list](https://posteezy.com/how-i-pick-free-web-tool-without-getting-lost-long-list)
 - ProductWatch: [https://productwatch.io/products/web-tools-list](https://productwatch.io/products/web-tools-list)
@@ -1178,6 +1177,10 @@ Main list: [https://kibovrwa.github.io/featured-on/](https://kibovrwa.github.io/
 - straw.page: [https://webtoolslist.straw.page/](https://webtoolslist.straw.page/)
 - TAAFT: [https://theresanaiforthat.com/@webtoolslist/](https://theresanaiforthat.com/@webtoolslist/)
 - Telegraph: [https://telegra.ph/Browser-tools-grouped-by-the-job-10-17](https://telegra.ph/Browser-tools-grouped-by-the-job-10-17)
+
+## unblurimg.org
+- SmartBizTools: [https://smartbiztools.io/ai-tools/unblurimg/](https://smartbiztools.io/ai-tools/unblurimg/)
+- try.tools: [https://try.tools/tools/unblurimg-784664](https://try.tools/tools/unblurimg-784664)
 
 ## Other projects
 
